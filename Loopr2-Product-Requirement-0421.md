@@ -1,16 +1,23 @@
+## 0421
 
 by yl
 - 刷新提示不够明显（建议：解锁后或者解锁前）
 - LRC不足，提醒时提供购买链接
 - icon 缺失的 coin 的显示
 - 价格输入容易输入为法币价格（右侧的币的提示，价格的提示）
-- lrc 余额限制的提醒不友好
+- lrc 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
 
 by lwc
 - 下单处 WETH = 0，能不能在旁边提供购买链接？
+- 交易 tx 的流水，目前没有 order 逻辑，让用户很困惑
+- 你的xxx交易所改为 您的xx交易所
+- alb requset 带cookie
+
 
 by zkl
 - 导航条，交易 菜单的激活状态不明显
+- 所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
+- 英文状态下的 transaction no data
 
 
 
