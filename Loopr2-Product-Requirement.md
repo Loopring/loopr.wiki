@@ -2,6 +2,7 @@
 ## 0420
 
 by yl
+
 - ‼️刷新提示不够明显（建议：解锁后或者解锁前）
 - ‼️LRC 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
 - ❗️LRC不足，提醒时提供购买链接
@@ -9,6 +10,7 @@ by yl
 - icon 缺失的 coin 的显示
 
 by lwc
+
 - ‼️交易 tx 的流水，目前没有 order 逻辑，让用户很困惑 （方案已设计完成，待执行）
 - ‼️Token详情的Weth不足让用户困惑。方案：告诉用户您当前的所有订单，需要xx数量的token，您缺少xxtoken的梳理，需要购买或者转换。
 - 下单处 WETH = 0，能不能在旁边提供购买链接？
@@ -16,11 +18,13 @@ by lwc
 
 
 by zkl
+
 - ❗️所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
 - 导航条，交易 菜单的激活状态不明显
 - 英文状态下的 transaction no data
 
 by community
+
 - ‼️撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
 - ‼️用户对去中心化交易的交易成本 理解缺失
 问题分析：
