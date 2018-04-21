@@ -57,16 +57,23 @@ Transaction
 
 Transfer
 - 🐞🐞速度很快的切换token transfer form 的 token 会出错
-- ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
-- gas fee的选择，老是点不中最佳推荐值
+- ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱。—— 整站的gas体验需要重构！！
+- ✅gas fee 字段 的UX优化（三种模式递进的UX:text->slide->input）
+- ✅gas fee 加上法币估值
+- ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
 
 Token
-- ⭐️⭐️⭐️
+     - 用户账户上有什么token，就展示什么token
+     -  取消当前的 add custom token 功能，将 add custom token 改为 favor token 
+          - 否则会衍生出：我们不支持的custom token  和 relay 不支持的 custoken 不一致导致的问题
+     - token的icons问题
+     - 整个token的展示逻辑就都变了，faovr不需要，带个加好？
 
 Wallet
+- ✅优化钱包备份页面：增加进入钱包的导航交互
 - ✅优化DemoWallet的提醒
-- ✅优化突出 wallet 类型的展示
-- ✅Unlock by Metamask  UX流程和 UI 优化
+- ✅优化突出wallet 类型的展示
+- ✅Unlock by Metamask  UX流程 和 UI 优化
 
 基础服务
 - ✅配置层 token 配置+过滤
