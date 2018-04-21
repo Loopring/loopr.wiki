@@ -44,6 +44,8 @@
 - 🐞Wallet Fills 和 Market fills 不关联联动
 
 #### Wallet
+- ⭐️metamask connect 时间有时过长，体验需优化
+- ⭐️keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
 - ✅优化钱包备份页面：增加进入钱包的导航交互
 - ✅优化DemoWallet的提醒
 - ✅优化突出wallet 类型的展示
