@@ -19,6 +19,12 @@ by zkl
 - 所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
 - 英文状态下的 transaction no data
 
+by community
+- 撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
+- 用户对去中心化交易的交易成本 理解缺失
+
+
+
 
 
 
