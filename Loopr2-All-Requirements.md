@@ -112,19 +112,19 @@ by yl
 - ⭐️⭐️LRC 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
 - ⭐️LRC不足，提醒时提供购买链接
 - ⭐️价格输入容易输入为法币价格（右侧的币的提示，价格的提示）
-- icon 缺失的 coin 的显示
+- ✅icon 缺失的 coin 的显示
 
 by lwc
 
 - ⭐️⭐️交易 tx 的流水，目前没有 order 逻辑，让用户很困惑 （方案已设计完成，待执行）
 - ⭐️⭐️Token详情的Weth不足让用户困惑。方案：告诉用户您当前的所有订单，需要xx数量的token，您缺少xxtoken的梳理，需要购买或者转换。
 - 下单处 WETH = 0，能不能在旁边提供购买链接？
-- 文案：你->您，的->地
+- ✅文案：你->您，的->地
 
 by zkl
 - ⭐️⭐️下单表单 total 部分的信息需要强化（间距和字体颜色）
-- ⭐️所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
-- 🐞英文状态下的 transaction no data
+- ⭐️所有的过滤筛选菜单，背景+placeholder 样式让人以为不可点击
+- ✅英文状态下的 transaction no data
 - 导航条，交易 菜单的激活状态不明显
 
 by community
@@ -136,7 +136,7 @@ by community
 by wallet
 - ⭐️⭐️⭐️yjmd (UI & UX)
 - ⭐️⭐️⭐️smcd (UI & UX)
-- metamask步骤优化：refresh 按钮的位置优化
+- ✅metamask步骤优化：refresh 按钮的位置优化
 
 #### 东哥反馈 0412
 
