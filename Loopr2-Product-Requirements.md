@@ -1,47 +1,11 @@
-
-## 0420
-
-by yl
-
-- ⭐️⭐️刷新提示不够明显（建议：解锁后或者解锁前）
-- ⭐️⭐️LRC 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
-- ⭐️LRC不足，提醒时提供购买链接
-- ⭐️价格输入容易输入为法币价格（右侧的币的提示，价格的提示）
-- icon 缺失的 coin 的显示
-
-by lwc
-
-- ⭐️⭐️交易 tx 的流水，目前没有 order 逻辑，让用户很困惑 （方案已设计完成，待执行）
-- ⭐️⭐️Token详情的Weth不足让用户困惑。方案：告诉用户您当前的所有订单，需要xx数量的token，您缺少xxtoken的梳理，需要购买或者转换。
-- 下单处 WETH = 0，能不能在旁边提供购买链接？
-- 文案：你->您，的->地
-
-by zkl
-- ⭐️⭐️下单表单 total 部分的信息需要强化（间距和字体颜色）
-- ⭐️所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
-- 🐞英文状态下的 transaction no data
-- 导航条，交易 菜单的激活状态不明显
-
-
-by community
-- ⭐️⭐️撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
-- ⭐️⭐️用户对去中心化交易的交易成本 理解缺失
-问题分析：
-关于撤单消耗gas问题：用户是不理解去路印 去中心交易模式的 交易成本的优点和缺点 ，不理解 去中心交易的使用场景（不适合高频小额交易） 导致很难接收 撤单要扣gas(有时还很贵)
-
-by wallet
-- ⭐️⭐️⭐️yjmd (UI & UX)
-- ⭐️⭐️⭐️smcd (UI & UX)
-- metamask步骤优化：refresh 按钮的位置优化
-
-## 04012~0431
+## 201804
 
 Airdrop
 - ⭐️⭐️用户自定义空投 eth gas —— 整站 GAS 体验的优化
 - ⭐️是否自动检测用户的eth余额，不够的话提醒用户
 - 🐞🐞每次返回的空投结果都不一样(负载均衡和request cookie)
 - ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
-- ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 ）
+- ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 5、提示用户如何获取 NEO 和QTUM 地址等 ）
 
 Token
 - ⭐️⭐️⭐️用户address上有什么token，就展示什么token,无需 add custome token 功能
@@ -84,6 +48,8 @@ Wallet
 - ✅优化DemoWallet的提醒
 - ✅优化突出wallet 类型的展示
 - ✅Unlock by Metamask  UX流程 和 UI 优化
+- ✅白名单
+- ✅Beta版交易限额设置
 
 Tikcer
 - ✅优化ui：table 色彩层次
@@ -104,66 +70,83 @@ Tikcer
 
 
 
+## 0420 feedbacks
+
+by yl
+
+- ⭐️⭐️刷新提示不够明显（建议：解锁后或者解锁前）
+- ⭐️⭐️LRC 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
+- ⭐️LRC不足，提醒时提供购买链接
+- ⭐️价格输入容易输入为法币价格（右侧的币的提示，价格的提示）
+- icon 缺失的 coin 的显示
+
+by lwc
+
+- ⭐️⭐️交易 tx 的流水，目前没有 order 逻辑，让用户很困惑 （方案已设计完成，待执行）
+- ⭐️⭐️Token详情的Weth不足让用户困惑。方案：告诉用户您当前的所有订单，需要xx数量的token，您缺少xxtoken的梳理，需要购买或者转换。
+- 下单处 WETH = 0，能不能在旁边提供购买链接？
+- 文案：你->您，的->地
+
+by zkl
+- ⭐️⭐️下单表单 total 部分的信息需要强化（间距和字体颜色）
+- ⭐️所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
+- 🐞英文状态下的 transaction no data
+- 导航条，交易 菜单的激活状态不明显
+
+by community
+- ⭐️⭐️撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
+- ⭐️⭐️用户对去中心化交易的交易成本 理解缺失
+问题分析：
+关于撤单消耗gas问题：用户是不理解去路印 去中心交易模式的 交易成本的优点和缺点 ，不理解 去中心交易的使用场景（不适合高频小额交易） 导致很难接收 撤单要扣gas(有时还很贵)
+
+by wallet
+- ⭐️⭐️⭐️yjmd (UI & UX)
+- ⭐️⭐️⭐️smcd (UI & UX)
+- metamask步骤优化：refresh 按钮的位置优化
+
+
 ## Before 0412
 
-- done: airdrop
-    - 提醒airdrop 需要消费gas
-    - 提醒如何获取 NEO address
-- done: 白名单
-- done：logo加上版本提示
-- done: 账号加上账号类型（Demo,Metamask）
-- done: 下单菜单中菜单数量过多，显示需要优化
-- done：unlock wallet：时判断metamask未安装和锁定状态，直接在解锁按钮上提示用户
-- fixed: 修复视频背景全屏的bug
-- fixed: ticker popover render
-- fixed: balance socket render
-- fixed：order locales bug
-- fixed: portfolio 页面链接跳转
-- fixed：未登录情况下，访问trade，返回home页
-- fixed: ticker: 只有一个参考市场的时候（第一个和第二个的margin有问题）
-- fixed: ticker: price formatter
-- fixed: token popover render bug
-- fixed: trend display red or green
-- todo: 路由：notfund
+#### wallet team
+
+- ✅logo加上版本提示
+- ✅账号加上账号类型（Demo,Metamask）
+- ✅下单菜单中菜单数量过多，显示需要优化
+- ✅unlock wallet：时判断metamask未安装和锁定状态，直接在解锁按钮上提示用户
+- ✅修复视频背景并非全屏的bug
+- ✅ticker popover render
+- ✅balance socket render
+- ✅order locales bug
+- ✅portfolio 页面链接跳转
+- ✅未登录情况下，访问trade，返回home页
+- ✅ticker: 只有一个参考市场的时候（第一个和第二个的margin有问题）
+- ✅ticker: price formatter
+- ✅token popover render bug
+- ✅trend display red or green
+- ❗️notfund路由
+- ❗️exception Page 501 502,404
+
+#### 东哥反馈 0412
+
+- 首页导航条变为白色，试一下light video 的效果
+- 导航条下拉圆角
+- ✅移动端页面 背景和设计
+- ✅底部ticker的change的显示
+- ✅wallet 页面的主体内容的高度（自动占满屏幕的初值空间）
+
+#### 东哥反馈 0411
+- ✅首页视频背景
+- ✅Home Wallet DEX 的显示和隐藏
+- ✅字体太细
+- ✅移动端 user-agent 判断，展示引导mobile设计的新页面
+
+#### 东哥反馈 0407
+- ✅首页：滚动的行情字体没有层次，价格字体可以小点
+- ✅首页：滚动的行情的位置
+- ✅导航条：解锁后Home导航条应该隐藏掉
+- Settings: 未解锁钱包，trade tab 不予以显示
+- 弹框：所有的弹出框 高度居中
 
 
-## 东哥反馈 0412
-- 高：首页导航条变为白色，试一下light video 的效果
-- 高：移动端页面 背景和设计
-- 高：底部ticker的change的显示
-- 低：导航条下拉圆角
-- fixed: wallet 页面的主体内容的高度（自动占满屏幕的初值空间）
-
-## 东哥反馈 0411
-- fixed：首页视频背景
-- fixed:   Home Wallet DEX 的显示和隐藏
-- fixed:  字体太细
-- fixed:  移动端 user-agent 判断，展示引导mobile设计的新页面
-
-## 东哥反馈 0407
-- fixed: 首页：滚动的行情字体没有层次，价格字体可以小点
-- fixed：首页：滚动的行情的位置
-- fixed:导航条：解锁后Home导航条应该隐藏掉
-- 低：Settings: 未解锁钱包，trade tab 不予以显示
-- 低：弹框：所有的弹出框 高度居中
-
-## 团队意见
-- 字体大小：placeholder 字体
-- Notification Center: 用户某些消息可能没看清，给用户一个能够看到所有Notification的功能
-- 按钮：部分按钮的大小是否过大？（设计师设计的比较大）
-- slider：是否设置最小step 5或者10，帮助用户决策，减少点击时的误差
-- Form：表单布局整体优化：placeOrder,Convert,Transfer
-- Form：Convert Form 设置amount的输入框，左右布局和Convert页面非常不协调。但是整站是左右布局的
-- Form：PlaceOrder 的布局，sell form 和 buy form 之间间距过大。
-- Fonts：中文情况下，字体显示不友好
-- fixed：Notification：error 和 success 颜色过于鲜艳
-- relay input 长度 （内容显示不全，并且没有对齐）
-- trading：各个设置选项，需要添加 tip 文案 
-- 订单列表展示 expired time
-- 左侧 token list的最大高度 和 右侧 tx的最大高度不一致
-- token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
-
-## 其他问题
-- 配置从本地转移到Server：例如支持的tokens，目前都是本地，一旦调整，就要重新发布app
 
 
