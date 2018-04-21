@@ -2,36 +2,76 @@
 ## 0420
 
 by yl
-‼️‼️
-- ❗️❗️刷新提示不够明显（建议：解锁后或者解锁前）
-- ❗️❗️LRC 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
-- ❗️LRC不足，提醒时提供购买链接
-- ❗️价格输入容易输入为法币价格（右侧的币的提示，价格的提示）
+
+- ⭐️⭐️刷新提示不够明显（建议：解锁后或者解锁前）
+- ⭐️⭐️LRC 余额限制的提醒不友好：gateway base filter owner hold lrc less than 0
+- ⭐️LRC不足，提醒时提供购买链接
+- ⭐️价格输入容易输入为法币价格（右侧的币的提示，价格的提示）
 - icon 缺失的 coin 的显示
 
 by lwc
 
-- ❗️❗️交易 tx 的流水，目前没有 order 逻辑，让用户很困惑 （方案已设计完成，待执行）
-- ❗️Token详情的Weth不足让用户困惑。方案：告诉用户您当前的所有订单，需要xx数量的token，您缺少xxtoken的梳理，需要购买或者转换。
+- ⭐️⭐️交易 tx 的流水，目前没有 order 逻辑，让用户很困惑 （方案已设计完成，待执行）
+- ⭐️⭐️Token详情的Weth不足让用户困惑。方案：告诉用户您当前的所有订单，需要xx数量的token，您缺少xxtoken的梳理，需要购买或者转换。
 - 下单处 WETH = 0，能不能在旁边提供购买链接？
 - 文案：你->您，的->地
 
 by zkl
-
-- ❗️所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
+- ⭐️⭐️下单表单 total 部分的信息需要强化（间距和字体颜色）
+- ⭐️所有的过滤筛选菜单，背景+placehold 样式让人以为不可点击
+- 🐞英文状态下的 transaction no data
 - 导航条，交易 菜单的激活状态不明显
-- 英文状态下的 transaction no data
+
 
 by community
-
-- ❗️❗️撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
-- ❗️❗️用户对去中心化交易的交易成本 理解缺失
+- ⭐️⭐️撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
+- ⭐️⭐️用户对去中心化交易的交易成本 理解缺失
 问题分析：
 关于撤单消耗gas问题：用户是不理解去路印 去中心交易模式的 交易成本的优点和缺点 ，不理解 去中心交易的使用场景（不适合高频小额交易） 导致很难接收 撤单要扣gas(有时还很贵)
 
+by wallet
+- ⭐️⭐️⭐️yjmd (UI & UX)
+- ⭐️⭐️⭐️smcd (UI & UX)
+- metamask步骤优化：refresh 按钮的位置优化
+
+## 04012~0431
+
+Airdrop
+   - ⭐️⭐️用户空投想自定义 eth gas 
+   - ⭐️是否自动检测用户的eth余额，不够的话提醒用户
+   - 🐞🐞每次返回的空投结果都不一样(负载均衡和request cookie)
+   - ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
+   - ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 ）
+Transaction
+    - 🐞🐞🐞pending tx 有一定可能性会丢失
+    - ⭐️⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
+    - ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出
+    - cancel tx icon 展示让人误解，以为是能点击x号
+    - cancel order相关的tx目前是三种情况，显示的是否正确？
+    - ✅⭐️⭐️tx的时间太长（三个快确认，变为1个块确认）
+    - ✅🐞convert tx 展示有问题 
+    - ✅enable tx icon 展示
+Transfer
+   - ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
+   - gas fee的选择，老是点不中最佳推荐值
+Token
+   - ⭐️⭐️⭐️
+Wallet
+   - ✅优化DemoWallet的提醒
+   - ✅优化突出 wallet 类型的展示
+   - ✅Unlock by Metamask  UX流程和 UI 优化
+
+   
+
+基础服务
+   - ✅配置层 token 配置+过滤
 
 
-## BUG & ENHANCEMENT & FEATURE
+
+
+
+
+## 04
 - done: airdrop
     - 提醒airdrop 需要消费gas
     - 提醒如何获取 NEO address
@@ -40,7 +80,7 @@ by community
 - done: 账号加上账号类型（Demo,Metamask）
 - done: 下单菜单中菜单数量过多，显示需要优化
 - done：unlock wallet：时判断metamask未安装和锁定状态，直接在解锁按钮上提示用户
-- fixed：修复视频背景全屏的bug
+- fixed: 修复视频背景全屏的bug
 - fixed: ticker popover render
 - fixed: balance socket render
 - fixed：order locales bug
@@ -50,7 +90,7 @@ by community
 - fixed: ticker: price formatter
 - fixed: token popover render bug
 - fixed: trend display red or green
-- 路由：notfund
+- todo: 路由：notfund
 
 
 ## 东哥反馈 0412
