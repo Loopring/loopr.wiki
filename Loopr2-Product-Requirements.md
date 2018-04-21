@@ -123,8 +123,23 @@ by wallet
 - ✅ticker: price formatter
 - ✅token popover render bug
 - ✅trend display red or green
+- ⭐️⭐️⭐️Notification Center: 用户某些消息可能没看清，给用户一个查看所有提醒的功能
+- ✅按钮：部分按钮的大小是否过大？（设计师设计的比较大）
+- ✅Form：PlaceOrder 的布局，sell form 和 buy form 之间间距过大。
+- ✅Notification：error 和 success 颜色过于鲜艳
+- ✅左侧 token list的最大高度 和 右侧 tx的最大高度不一致
+- ❗️❗️Form：表单布局整体优化：placeOrder,Convert,Transfer
+- ❗️❗Convert: amount input layout 非常不协调,但是整站是左右布局的
+- ❗️❗️token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
+- ❗️❗️配置从本地转移到Server：例如支持的tokens，目前都是本地，一旦调整，就要重新发布app
 - ❗️notfund路由
 - ❗️exception Page 501 502,404
+- ❗️slider：是否设置最小step 5或者10，帮助用户决策，减少点击时的误差
+- ❗️字体大小：placeholder 字体和整体不一致
+- ❗️Fonts：中文情况下，字体显示不友好
+- ❗️setting relay input 长度 （内容显示不全，并且没有对齐）
+- ❗️setting trading：各个设置选项，需要添加 tip 文案 
+- ❗️订单列表展示 expired time
 
 #### 东哥反馈 0412
 
@@ -146,7 +161,4 @@ by wallet
 - ✅导航条：解锁后Home导航条应该隐藏掉
 - Settings: 未解锁钱包，trade tab 不予以显示
 - 弹框：所有的弹出框 高度居中
-
-
-
 
