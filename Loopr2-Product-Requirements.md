@@ -37,7 +37,7 @@ by wallet
 ## 04012~0431
 
 Airdrop
-- ⭐️⭐️用户空投想自定义 eth gas 
+- ⭐️⭐️用户自定义空投 eth gas —— 整站 GAS 体验的优化
 - ⭐️是否自动检测用户的eth余额，不够的话提醒用户
 - 🐞🐞每次返回的空投结果都不一样(负载均衡和request cookie)
 - ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
@@ -79,7 +79,6 @@ Orders & Fills
 - 🐞Market Fills 的 filter 跟随 market 联动
 - 🐞Wallet Fills 和 Market fills 不关联联动
 
-
 Wallet
 - ✅优化钱包备份页面：增加进入钱包的导航交互
 - ✅优化DemoWallet的提醒
@@ -93,12 +92,15 @@ Tikcer
 - ✅增加 ticker trend component 控制行情红色绿色变化
 
 基础服务
+- ⭐️⭐️⭐️整站GAS解决方案（详情查看 Loopr2 PKR ）
+- ⭐️⭐️⭐️ Sockets架构优化（详情查看 Loopr2 PKR ）
 - ✅配置层 token 配置+过滤
 
 其他
+- ⭐️⭐️⭐️Help Document （详情查看 Loopr2 PKR ）
+- ⭐️⭐️⭐️奇怪的问题 （详情查看 Loopr2 PKR ）
 - advance trade page (orderbook,trend)
 - ringinfo
-
 
 
 
