@@ -1,4 +1,4 @@
-# Requirements from wallet
+# Requirements from frontend
 
 #### Airdrop
 - ⭐️⭐️用户自定义空投 eth gas —— 整站 GAS 体验的优化
