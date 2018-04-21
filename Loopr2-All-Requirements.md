@@ -27,7 +27,7 @@
 
 #### Transfer
 - 🐞🐞速度很快的切换token transfer form 的 token 会出错
-- ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱。—— 整站的gas体验需要重构！！
+- ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
 - ✅gas fee 字段 的UX优化（三种模式递进的UX:text->slide->input）
 - ✅gas fee 加上法币估值
 - ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
