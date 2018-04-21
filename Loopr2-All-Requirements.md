@@ -10,7 +10,6 @@
 #### Token
 - ⭐️⭐️⭐️用户address上有什么token，就展示什么token,无需 add custome token 功能
 - 如果remove add custom token之后，token的展示逻辑就都变了，faovr是否需要，替换为+号？
-- 没有icon的token的icon显示优化
 - ✅增加token的默认排序（部分置顶其他按照balance数量）
 
 #### Transaction
