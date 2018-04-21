@@ -43,6 +43,12 @@ Airdrop
 - ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
 - ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 ）
 
+Token
+- ⭐️⭐️⭐️用户address上有什么token，就展示什么token,无需 add custome token 功能
+- 如果remove add custom token之后，token的展示逻辑就都变了，faovr是否需要，替换为+号？
+- 没有icon的token的icon显示优化
+- ✅增加token的默认排序（部分置顶其他按照balance数量）
+
 Transaction
 - 🐞🐞🐞pending tx 有一定可能性会丢失
 - 🐞🐞🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
@@ -62,12 +68,17 @@ Transfer
 - ✅gas fee 加上法币估值
 - ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
 
-Token
-     - 用户账户上有什么token，就展示什么token
-     -  取消当前的 add custom token 功能，将 add custom token 改为 favor token 
-          - 否则会衍生出：我们不支持的custom token  和 relay 不支持的 custoken 不一致导致的问题
-     - token的icons问题
-     - 整个token的展示逻辑就都变了，faovr不需要，带个加好？
+PalceOrder
+- pirce input 显示法币金额
+- ampunt input 显示最大金额
+- ⭐️⭐️⭐️LRC GAS的设置体验的继续优化
+- ✅增加 LRC GAS,Total字段的法币显示
+
+Orders & Fills
+- 🐞 Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
+- 🐞Market Fills 的 filter 跟随 market 联动
+- 🐞Wallet Fills 和 Market fills 不关联联动
+
 
 Wallet
 - ✅优化钱包备份页面：增加进入钱包的导航交互
@@ -75,11 +86,24 @@ Wallet
 - ✅优化突出wallet 类型的展示
 - ✅Unlock by Metamask  UX流程 和 UI 优化
 
+Tikcer
+- ✅优化ui：table 色彩层次
+- ✅优化ux：整行可点击切换市场
+- ✅🐞解决 popover render bug
+- ✅增加 ticker trend component 控制行情红色绿色变化
+
 基础服务
 - ✅配置层 token 配置+过滤
 
+其他
+- advance trade page (orderbook,trend)
+- ringinfo
 
-## 04
+
+
+
+## Before 0412
+
 - done: airdrop
     - 提醒airdrop 需要消费gas
     - 提醒如何获取 NEO address
