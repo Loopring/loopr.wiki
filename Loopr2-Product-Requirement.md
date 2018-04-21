@@ -37,38 +37,39 @@ by wallet
 ## 04012~0431
 
 Airdrop
-   - ⭐️⭐️用户空投想自定义 eth gas 
-   - ⭐️是否自动检测用户的eth余额，不够的话提醒用户
-   - 🐞🐞每次返回的空投结果都不一样(负载均衡和request cookie)
-   - ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
-   - ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 ）
-Transaction
-    - 🐞🐞🐞pending tx 有一定可能性会丢失
-    - ⭐️⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
-    - ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出
-    - cancel tx icon 展示让人误解，以为是能点击x号
-    - cancel order相关的tx目前是三种情况，显示的是否正确？
-    - ✅⭐️⭐️tx的时间太长（三个快确认，变为1个块确认）
-    - ✅🐞convert tx 展示有问题 
-    - ✅enable tx icon 展示
-Transfer
-   - ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
-   - gas fee的选择，老是点不中最佳推荐值
-Token
-   - ⭐️⭐️⭐️
-Wallet
-   - ✅优化DemoWallet的提醒
-   - ✅优化突出 wallet 类型的展示
-   - ✅Unlock by Metamask  UX流程和 UI 优化
+- ⭐️⭐️用户空投想自定义 eth gas 
+- ⭐️是否自动检测用户的eth余额，不够的话提醒用户
+- 🐞🐞每次返回的空投结果都不一样(负载均衡和request cookie)
+- ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
+- ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 ）
 
-   
+Transaction
+- 🐞🐞🐞pending tx 有一定可能性会丢失
+- 🐞🐞🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
+- ⭐️⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
+- ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出
+- cancel tx icon 展示让人误解，以为是能点击x号
+- others tx icon 能否更清楚些（目前是coin）
+- cancel order相关的tx目前是三种情况，显示的是否正确？
+- ✅⭐️⭐️tx的时间太长（三个快确认，变为1个块确认）
+- ✅🐞convert tx 展示有问题 
+- ✅tx 基础优化 （enable tx icon）
+
+Transfer
+- 🐞🐞速度很快的切换token transfer form 的 token 会出错
+- ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
+- gas fee的选择，老是点不中最佳推荐值
+
+Token
+- ⭐️⭐️⭐️
+
+Wallet
+- ✅优化DemoWallet的提醒
+- ✅优化突出 wallet 类型的展示
+- ✅Unlock by Metamask  UX流程和 UI 优化
 
 基础服务
-   - ✅配置层 token 配置+过滤
-
-
-
-
+- ✅配置层 token 配置+过滤
 
 
 ## 04
