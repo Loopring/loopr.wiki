@@ -11,6 +11,7 @@
 - ⭐️⭐️Place Order Form
 - ⭐️⭐️Sockets性能和结架构优化
 - ⭐️Token模块
+- Help & FAQ & Feedback
 - Notification
 
 ## Loopr3
