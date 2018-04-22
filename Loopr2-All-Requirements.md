@@ -58,11 +58,6 @@
 - ✅🐞解决 popover render bug
 - ✅增加 ticker trend component 控制行情红色绿色变化
 
-#### 基础服务
-- ⭐️⭐️⭐️整站GAS解决方案（详情查看 Loopr2 PKR ）
-- ⭐️⭐️⭐️ Sockets架构优化（详情查看 Loopr2 PKR ）
-- ✅配置层 token 配置+过滤
-
 #### others
 - ⭐️⭐️⭐️Help Document （详情查看 Loopr2 PKR ）
 - ⭐️⭐️⭐️奇怪的问题 （详情查看 Loopr2 PKR ）
