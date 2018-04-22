@@ -1,21 +1,30 @@
 
+## Loopr2
 
-
-## User Feedback
+#### User Feedback
 - ⭐️⭐️⭐️GAS问题解决方案（ETH GAS和LRCFee）
 - ⭐️⭐️⭐️Refresh问题解决方案 ( Unlock / Account module / Sign)
 - ⭐️⭐️⭐️Depth & Price Chart (Avanced Trade)
 - ⭐️⭐️Transaction模块（extraData + OrderTx）
 
-## Team Plan
+#### Team Plan
 - ⭐️⭐️Place Order Form
-- ⭐️⭐️Help Document
 - ⭐️⭐️Sockets性能和结架构优化
 - ⭐️Token模块
+- Notification
 
 ## Loopr3
-- ⭐️⭐️⭐️YJGM
+- Theme
+- Animation
+
+## Others Products
+- ⭐️YJGM Widget
 - ⭐️⭐️⭐️SMGM
+- Loopring.js SDK
+- Loopr UI SDK
+- Loopr Mobile Web App for Imtoken/Mytoken
+
+
 
 ## 其他疑难杂症
 - cloudfare 证书服务不稳定（目前找不到规律，表现的问题是：不用VPN无法打开loopr2）
