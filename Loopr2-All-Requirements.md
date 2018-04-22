@@ -99,6 +99,7 @@
 - 配置从本地转移到Server：例如支持的tokens，目前都是本地，一旦调整，就要重新发布app
 - advance trade page (orderbook,trend)
 - ringinfo
+- socket 断开或者长久没连接时的提醒？
 
 
 # Requirements From Other Sources
