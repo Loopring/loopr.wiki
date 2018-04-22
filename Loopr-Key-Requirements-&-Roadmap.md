@@ -18,8 +18,9 @@
 - Animation
 
 ## Others Products
-- ⭐️YJGM Widget
-- ⭐️⭐️⭐️SMGM
+
+- YJGM Widget
+- SMGM
 - Loopring.js SDK
 - Loopr UI SDK
 - Loopr Mobile Web App for Imtoken/Mytoken
