@@ -5,22 +5,18 @@
 - ⭐️⭐️ Refresh & Unlock
 - ⭐️Token： 用户address上有什么token，就展示什么token 无需 addCustomToken + load token
 
-
 ## 重要且紧急
 - 5月1日发布 
   - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改
   - ⭐️⭐️HelpCenter + FAQ + Feedback (SASS Of ZenDesk)
   - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
   - ⭐️⭐️Content for release countdown
-- Transaction 
-  - 🐞pending tx 有一定可能性会丢失
+- Transaction
+  - 🐞pending tx 部分无法返回
+  - 🐞速度很快的切换token transfer form 的 token 会出错
   - 🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
 - Airdrop
   - 🐞Airdrop 每次返回的空投结果都不一样(负载均衡和request cookie)
-- Orders & Fills
-  - 🐞Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
-  - 🐞Market Fills 的 filter 跟随 market 联动，Wallet Fills 和 Market fills 的联动
-  - 🐞速度很快的切换token transfer form 的 token 会出错
 - PlaceOrder
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
@@ -57,6 +53,9 @@
   - token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
   - notfund路由
   - exception Page 501 502,404
+- Order & Fills
+  - 🐞Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
+  - 🐞Market Fills 的 filter 跟随 market 联动
 
 ## 不重要不紧急
 
