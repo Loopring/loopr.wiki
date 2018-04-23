@@ -2,15 +2,15 @@
 - ⭐️⭐️ 深度和趋势图（Orderbook + Price chart）
 - ⭐️⭐️ GAS整体优化
 - ⭐️⭐️ Refresh & Unlock
-- ⭐️Token： 用户address上有什么token，就展示什么token,无需addCustomeToken功能（tokenList ux 需对应调整）
-- YJMY
-- SMGM
+- ⭐️Token： 用户address上有什么token，就展示什么token 无需 addCustomToken + load token
 
 ## 重要且紧急
+
 - 5月1日发布 
-  - ⭐️⭐️ 开放市场+市场对，市场的参考价和参考行情要修改
-  - ⭐️⭐️ HelpCenter + FAQ + Feedback (SASS Of ZenDesk)
-  - ⭐️⭐️ OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
+  - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改
+  - ⭐️⭐️HelpCenter + FAQ + Feedback (SASS Of ZenDesk)
+  - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
+  - ⭐️⭐️Content for release countdown
 - Transaction 
   - 🐞pending tx 有一定可能性会丢失
   - 🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
@@ -24,7 +24,11 @@
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
   - ⭐️amount slider 和 amount input 数据联动
-
+- Loopr3
+  - Theme Container
+  - Animation Container
+  - Sockets Container
+  
 ## 重要不紧急
 
 - Transaction 
