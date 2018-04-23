@@ -22,8 +22,8 @@
   - ⭐️amount input 显示最大金额
   - ⭐️amount slider 和 amount input 数据联动
 - Other  
-- 🐞cloudfare 证书服务不稳定（目前找不到规律，表现的问题是：不用VPN无法打开loopr2）
-- 🐞证书缓存导致用户页面无法打开（目前本地无法复现这个问题）
+  - 🐞cloudfare 证书服务不稳定（目前找不到规律，表现的问题是：不用VPN无法打开loopr2）
+  - 🐞证书缓存导致用户页面无法打开（目前本地无法复现这个问题）
 
 ## 重要不紧急
 
