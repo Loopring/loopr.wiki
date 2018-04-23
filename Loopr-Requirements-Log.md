@@ -1,4 +1,13 @@
 
+#### 0423 Place Order Test
+
+- 🐞🐞🐞网络请求时长很不稳定： TTFB 时间有时 几百毫秒，有时几十秒 （目前 eth 接口出现上述问题）
+- 🐞orders的过滤有问题
+- ⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，存在困惑
+- 历史成交刷新不出来（杨立出现这个问题，其他人未重现，可能是服务器重启？）
+- 结论：1、深度很重要 2、刷新对用户很重要 3、cancel order 没给用户交待清楚 4、撮合为什么慢，很困惑 5、等待的过程很痛苦 6、order fills 和 tx很难对的上
+- RadarRelay VS Loopr ：Convert 和 Enable 自动化好处明显
+
 
 #### 0423 Daniel
 - 国际化：英文翻译不准确，我们队locales进行模块化规范——去重
