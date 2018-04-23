@@ -16,10 +16,9 @@
 - 🐞🐞🐞pending tx 有一定可能性会丢失
 - 🐞🐞🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
 - ⭐️⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
-- ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出
-- cancel tx icon 展示让人误解，以为是能点击x号
-- others tx icon 能否更清楚些（目前是coin）
-- cancel order相关的tx目前是三种情况，显示的是否正确？
+- ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出。 
+- ⭐️⭐️⭐️cancel order相关的tx三种情况的优化
+- cancel tx icon 展示让人误解，以为是能点击x号，others tx icon 能否更清楚些（目前是coin）
 - ✅⭐️tx的时间太长（三个快确认，变为1个块确认）
 - ✅🐞convert tx 展示有问题 
 - ✅tx 基础优化 （enable tx icon）
