@@ -1,11 +1,12 @@
+
 ## To Discuss
 - ⭐️⭐️ 深度和趋势图（Orderbook + Price chart）
 - ⭐️⭐️ GAS整体优化
 - ⭐️⭐️ Refresh & Unlock
 - ⭐️Token： 用户address上有什么token，就展示什么token 无需 addCustomToken + load token
 
-## 重要且紧急
 
+## 重要且紧急
 - 5月1日发布 
   - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改
   - ⭐️⭐️HelpCenter + FAQ + Feedback (SASS Of ZenDesk)
@@ -24,13 +25,15 @@
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
   - ⭐️amount slider 和 amount input 数据联动
+- Other  
+- 🐞cloudfare 证书服务不稳定（目前找不到规律，表现的问题是：不用VPN无法打开loopr2）
+- 🐞证书缓存导致用户页面无法打开（目前本地无法复现这个问题）
+
+## 重要不紧急
+
 - Loopr3
   - Theme Container
   - Animation Container
-  - Sockets Container
-  
-## 重要不紧急
-
 - Transaction 
    - ⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
    - ⭐️pending tx 需要重发的功能（部分failed tx 无法获取状态？）
