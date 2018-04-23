@@ -1,56 +1,34 @@
-# Requirements from frontend
-
-#### Airdrop
-- ⭐️用户自定义空投 eth gas(同整站 GAS 体验的优化）
-- ⭐️是否自动检测用户的eth余额，不够的话提醒用户
-- 🐞每次返回的空投结果都不一样(负载均衡和request cookie)
-
-#### Token
-- ⭐️⭐️⭐️用户address上有什么token，就展示什么token,无需 add custome token 功能 （对应token list ux 需调整 favor）
-- ✅增加token的默认排序（部分置顶其他按照balance数量）
-
-#### Transaction
-- 🐞🐞🐞pending tx 有一定可能性会丢失
-- 🐞🐞🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
-- ⭐️⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
-- ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出。 
-- ⭐️⭐️⭐️cancel order相关的tx三种情况的优化
-- cancel tx icon 展示让人误解，以为是能点击x号，others tx icon 能否更清楚些（目前是coin）
-
-#### Transfer
-- 🐞🐞速度很快的切换token transfer form 的 token 会出错
-- ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
-
-#### PalceOrder
-- pirce input 提示价格对应的法币金额
-- amount input 显示最大金额
-- amount slider 和 amount input 数据联动
-- ✅增加 LRC GAS,Total字段的法币显示
-
-#### Orders & Fills
-- 🐞 Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
-- 🐞Market Fills 的 filter 跟随 market 联动
-- 🐞Wallet Fills 和 Market fills 不关联联动
-
-#### Wallet
-- ⭐️metamask connect 时间有时过长，体验需优化
-- ⭐️keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
-
-
-
-
 
 
 ## 重要且紧急
 
-#### 5月1日发布
-- 开放市场+市场对，市场的参考价和参考行情要修改
-- 深度和趋势图（Orderbook + Price chart）
-- FAQ + Feedback + Help  (Modal)
+- ⭐️⭐️5月1日发布 - 开放市场+市场对，市场的参考价和参考行情要修改
+- ⭐️⭐️5月1日发布 - 深度和趋势图（Orderbook + Price chart）
+- ⭐️⭐️5月1日发布 - FAQ + Feedback + HelpCenter  (SASS / Modal)
+- ⭐️⭐️5月1日发布 - OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
+- ⭐️⭐️5月1日发布 - CancelTx 优化：一个tx展示order所有相关token资产收入和支出tx
+- ⭐️⭐️5月1日发布 - GAS整体优化
+- ⭐️⭐️5月1日发布 - GAS整体优化
+- 🐞pending tx 有一定可能性会丢失
+- 🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
+- 🐞Airdrop 每次返回的空投结果都不一样(负载均衡和request cookie)
+- 🐞Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
+- 🐞Market Fills 的 filter 跟随 market 联动，Wallet Fills 和 Market fills 的联动
+- 🐞速度很快的切换token transfer form 的 token 会出错
 
 ## 重要不紧急
+- ⭐️⭐️Token 用户address上有什么token，就展示什么token,无需 add custome token 功能 （对应token list ux 需调整 favor）
+- ⭐️⭐️Transaction 展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
+- ⭐️PlaceOrder pirce input 提示价格对应的法币金额
+- ⭐️PlaceOrder amount input 显示最大金额
+- ⭐️PlaceOrder amount slider 和 amount input 数据联动
+- ⭐️Airdrop 用户自定义空投 eth gas(同整站 GAS 体验的优化）
+- ⭐️Airdrop 是否自动检测用户的eth余额，不够的话提醒用户
 - ⭐️Notification Center: 用户某些消息可能没看清，给用户一个查看所有提醒的功能
 - ⭐️ringinfo
+- ⭐️metamask connect 时间有时过长，体验需优化
+- ⭐️keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
+- Transaction cancel tx icon 展示让人误解，以为是能点击x号，others tx icon 能否更清楚些（目前是coin）
 - Form：表单布局整体优化：placeOrder,Convert,Transfer
 - Convert: amount input layout 非常不协调,但是整站是左右布局的
 - token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
@@ -85,6 +63,7 @@
 
 #### Transaction
 
+- ✅增加token的默认排序（部分置顶其他按照balance数量）
 - ✅⭐️tx的时间太长（三个快确认，变为1个块确认）
 - ✅🐞convert tx 展示有问题 
 - ✅tx 基础优化 （enable tx icon）
@@ -106,6 +85,7 @@
 
 #### 其他
 
+- ✅增加 LRC GAS,Total字段的法币显示
 - ✅logo加上版本提示
 - ✅账号加上账号类型（Demo,Metamask）
 - ✅下单菜单中菜单数量过多，显示需要优化
