@@ -2,9 +2,9 @@
 ## Loopr2
 
 #### User Feedback
+- ⭐️⭐️⭐️Depth & Price Chart (Avanced Trade)
 - ⭐️⭐️⭐️GAS问题解决方案（ETH GAS和LRCFee）
 - ⭐️⭐️⭐️Refresh问题解决方案 ( Unlock / Account module / Sign)
-- ⭐️⭐️⭐️Depth & Price Chart (Avanced Trade)
 - ⭐️⭐️Transaction模块（extraData + OrderTx）
 
 #### Team Plan
