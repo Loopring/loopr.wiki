@@ -8,15 +8,15 @@
 ## 重要且紧急
 - 5月1日发布 
   - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改
-  - ⭐️⭐️HelpCenter + FAQ + Feedback (SASS Of ZenDesk)
+  - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
   - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
   - ⭐️⭐️Content for release countdown
 - Transaction
   - 🐞pending tx 部分无法返回
-  - 🐞速度很快的切换token transfer form 的 token 会出错
-  - 🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
+  - 🐞速度很快的切换token，transfer form 的 token 会出错
+  - 🐞tx间歇性出现会页面不停刷新闪动情况（原因：好像是多个 socket 连接引起的）
 - Airdrop
-  - 🐞Airdrop 每次返回的空投结果都不一样(负载均衡和request cookie)
+  - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
 - PlaceOrder
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
