@@ -1,15 +1,12 @@
 # Requirements from frontend
 
 #### Airdrop
-- ⭐️⭐️用户自定义空投 eth gas —— 整站 GAS 体验的优化
+- ⭐️用户自定义空投 eth gas(同整站 GAS 体验的优化）
 - ⭐️是否自动检测用户的eth余额，不够的话提醒用户
-- 🐞🐞每次返回的空投结果都不一样(负载均衡和request cookie)
-- ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
-- ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 5、提示用户如何获取 NEO 和QTUM 地址等 ）
+- 🐞每次返回的空投结果都不一样(负载均衡和request cookie)
 
 #### Token
-- ⭐️⭐️⭐️用户address上有什么token，就展示什么token,无需 add custome token 功能
-- 如果remove add custom token之后，token的展示逻辑就都变了，faovr是否需要，替换为+号？
+- ⭐️⭐️⭐️用户address上有什么token，就展示什么token,无需 add custome token 功能 （对应token list ux 需调整 favor）
 - ✅增加token的默认排序（部分置顶其他按照balance数量）
 
 #### Transaction
@@ -19,16 +16,10 @@
 - ⭐️⭐️⭐️Order相关的tx逻辑分散，不清楚：解决方案：全部合并为一个order类型的tx,一个tx展示所有相关token资产收入和支出。 
 - ⭐️⭐️⭐️cancel order相关的tx三种情况的优化
 - cancel tx icon 展示让人误解，以为是能点击x号，others tx icon 能否更清楚些（目前是coin）
-- ✅⭐️tx的时间太长（三个快确认，变为1个块确认）
-- ✅🐞convert tx 展示有问题 
-- ✅tx 基础优化 （enable tx icon）
 
 #### Transfer
 - 🐞🐞速度很快的切换token transfer form 的 token 会出错
 - ⭐️⭐️⭐️transfer gas 的默认值优化，建议直接使用系统推荐值，并帮用户计算省了多少钱
-- ✅gas fee 字段 的UX优化（三种模式递进的UX:text->slide->input）
-- ✅gas fee 加上法币估值
-- ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
 
 #### PalceOrder
 - pirce input 提示价格对应的法币金额
@@ -44,33 +35,18 @@
 #### Wallet
 - ⭐️metamask connect 时间有时过长，体验需优化
 - ⭐️keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
-- ✅优化钱包备份页面：增加进入钱包的导航交互
-- ✅优化DemoWallet的提醒
-- ✅优化突出wallet 类型的展示
-- ✅Unlock by Metamask  UX流程 和 UI 优化
-- ✅白名单
-- ✅Beta版交易限额设置
-
-#### Tikcer
-- ✅优化ui：table 色彩层次
-- ✅优化ux：整行可点击切换市场
-- ✅🐞解决 popover render bug
-- ✅增加 ticker trend component 控制行情红色绿色变化
 
 
 
 
 
+
+## 重要且紧急
 
 #### 5月1日发布
 - 开放市场+市场对，市场的参考价和参考行情要修改
 - 深度和趋势图（Orderbook + Price chart）
 - FAQ + Feedback + Help  (Modal)
-- 
-
-## 重要且紧急
-
-
 
 ## 重要不紧急
 - ⭐️Notification Center: 用户某些消息可能没看清，给用户一个查看所有提醒的功能
@@ -94,6 +70,41 @@
 - socket 断开或者长久没连接时的提醒？
 
 ## 已完成
+
+#### Airdrop
+
+- ✅用户总是使用 demo 账号进行绑定空投（给予提示请使用其他方式解锁账号）
+- ✅ux 优化（1、去除类型 2、增加 ETH 地址展示 3、优化表单布局 4、文案优化 5、提示用户如何获取 NEO 和QTUM 地址等 ）
+
+#### Transfer
+
+- ✅gas fee 字段 的UX优化（三种模式递进的UX:text->slide->input）
+- ✅gas fee 加上法币估值
+- ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
+
+
+#### Transaction
+
+- ✅⭐️tx的时间太长（三个快确认，变为1个块确认）
+- ✅🐞convert tx 展示有问题 
+- ✅tx 基础优化 （enable tx icon）
+
+#### Wallet
+
+- ✅优化钱包备份页面：增加进入钱包的导航交互
+- ✅优化DemoWallet的提醒
+- ✅优化突出wallet 类型的展示
+- ✅Unlock by Metamask  UX流程 和 UI 优化
+- ✅白名单
+- ✅Beta版交易限额设置
+
+#### Tikcer
+- ✅优化ui：table 色彩层次
+- ✅优化ux：整行可点击切换市场
+- ✅🐞解决 popover render bug
+- ✅增加 ticker trend component 控制行情红色绿色变化
+
+#### 其他
 
 - ✅logo加上版本提示
 - ✅账号加上账号类型（Demo,Metamask）
