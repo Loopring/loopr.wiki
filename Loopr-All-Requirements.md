@@ -57,10 +57,36 @@
 - ✅🐞解决 popover render bug
 - ✅增加 ticker trend component 控制行情红色绿色变化
 
-#### others
-- ⭐️⭐️⭐️Help Document （详情查看 Loopr2 PKR ）
-- ⭐️⭐️⭐️奇怪的问题 （详情查看 Loopr2 PKR ）
-- ⭐️⭐️⭐️Notification Center: 用户某些消息可能没看清，给用户一个查看所有提醒的功能
+
+
+## 重要且紧急
+
+- ⭐️⭐️深度和趋势(orderbook,trend)
+- ⭐️⭐️Help Document
+
+## 重要不紧急
+- ⭐️Notification Center: 用户某些消息可能没看清，给用户一个查看所有提醒的功能
+- ⭐️ringinfo
+- Form：表单布局整体优化：placeOrder,Convert,Transfer
+- Convert: amount input layout 非常不协调,但是整站是左右布局的
+- token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
+- notfund路由
+- exception Page 501 502,404
+
+## 不重要不紧急
+
+- 时间格式优化：2018年4月22日晚上11点03分 => 2018年4月22日 23：03
+- 配置从本地转移到Server：例如支持的tokens，目前都是本地，一旦调整，就要重新发布app
+- setting trading：各个设置选项，需要添加 tip 文案 
+- setting relay input 长度 （内容显示不全，并且没有对齐）
+- 订单列表展示 expired time
+- Fonts：中文情况下，字体显示不友好
+- 字体大小：placeholder 字体和整体不一致
+- slider：是否设置最小step 5或者10，帮助用户决策，减少点击时的误差
+- socket 断开或者长久没连接时的提醒？
+
+## 已完成
+
 - ✅logo加上版本提示
 - ✅账号加上账号类型（Demo,Metamask）
 - ✅下单菜单中菜单数量过多，显示需要优化
@@ -70,35 +96,23 @@
 - ✅balance socket render
 - ✅order locales bug
 - ✅portfolio 页面链接跳转
-- ✅未登录情况下，访问trade，返回home页
-- ✅ticker: 只有一个参考市场的时候（第一个和第二个的margin有问题）
 - ✅ticker: price formatter
 - ✅token popover render bug
 - ✅trend display red or green
+- ✅ticker: 只有一个参考市场的时候（第一个和第二个的margin有问题）
 - ✅按钮：部分按钮的大小是否过大？（设计师设计的比较大）
 - ✅Form：PlaceOrder 的布局，sell form 和 buy form 之间间距过大。
 - ✅Notification：error 和 success 颜色过于鲜艳
 - ✅左侧 token list的最大高度 和 右侧 tx的最大高度不一致
-- ❗️❗️Form：表单布局整体优化：placeOrder,Convert,Transfer
-- ❗️❗Convert: amount input layout 非常不协调,但是整站是左右布局的
-- ❗️❗️token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
-- ❗️notfund路由
-- ❗️exception Page 501 502,404
-- slider：是否设置最小step 5或者10，帮助用户决策，减少点击时的误差
-- 字体大小：placeholder 字体和整体不一致
-- Fonts：中文情况下，字体显示不友好
-- setting relay input 长度 （内容显示不全，并且没有对齐）
-- setting trading：各个设置选项，需要添加 tip 文案 
-- 订单列表展示 expired time
-- 配置从本地转移到Server：例如支持的tokens，目前都是本地，一旦调整，就要重新发布app
-- advance trade page (orderbook,trend)
-- ringinfo
-- socket 断开或者长久没连接时的提醒？
+- ✅未登录情况下，访问trade，返回home页
+- ✅metamask步骤优化：refresh 按钮的位置优化
 
 
-# Requirements From Other Sources
+# Origin Requirements
 
-#### 0420 feedbacks
+#### 0420 Daniel
+
+#### 0420
 
 by community
 - ⭐️⭐️撤单体验的优化：1、用户不知道查单要消耗 gas 2、撤单 gas 费用太高（避免撤单或者减少撤单gas）
@@ -128,14 +142,7 @@ by zkl
 - ✅英文状态下的 transaction no data
 - 导航条，交易 菜单的激活状态不明显
 
-
-
-by wallet
-- ⭐️⭐️⭐️yjmd (UI & UX)
-- ⭐️⭐️⭐️smcd (UI & UX)
-- ✅metamask步骤优化：refresh 按钮的位置优化
-
-#### 东哥反馈 0412
+#### 0412 Daniel
 
 - 首页导航条变为白色，试一下light video 的效果
 - 导航条下拉圆角
@@ -143,13 +150,13 @@ by wallet
 - ✅底部ticker的change的显示
 - ✅wallet 页面的主体内容的高度（自动占满屏幕的初值空间）
 
-#### 东哥反馈 0411
+#### 0411 Daniel
 - ✅首页视频背景
 - ✅Home Wallet DEX 的显示和隐藏
 - ✅字体太细
 - ✅移动端 user-agent 判断，展示引导mobile设计的新页面
 
-#### 东哥反馈 0407
+#### 0407 Daniel
 - ✅首页：滚动的行情字体没有层次，价格字体可以小点
 - ✅首页：滚动的行情的位置
 - ✅导航条：解锁后Home导航条应该隐藏掉
