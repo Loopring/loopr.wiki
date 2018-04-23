@@ -32,9 +32,9 @@
 - ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
 
 #### PalceOrder
-- pirce input 显示法币金额
-- ampunt input 显示最大金额
-- ⭐️⭐️⭐️LRC GAS的设置体验的继续优化
+- pirce input 提示价格对应的法币金额
+- amount input 显示最大金额
+- amount slider 和 amount input 数据联动
 - ✅增加 LRC GAS,Total字段的法币显示
 
 #### Orders & Fills
