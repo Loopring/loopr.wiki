@@ -1,12 +1,16 @@
-
+## To Discuss
+- ⭐️⭐️ 深度和趋势图（Orderbook + Price chart）
+- ⭐️⭐️ GAS整体优化
+- ⭐️⭐️ Refresh & Unlock
+- ⭐️Token： 用户address上有什么token，就展示什么token,无需addCustomeToken功能（tokenList ux 需对应调整）
+- YJMY
+- SMGM
 
 ## 重要且紧急
 - 5月1日发布 
   - ⭐️⭐️ 开放市场+市场对，市场的参考价和参考行情要修改
-  - ⭐️⭐️ 深度和趋势图（Orderbook + Price chart）
-  - ⭐️⭐️ HelpCenter + FAQ + Feedback (SASS)
+  - ⭐️⭐️ HelpCenter + FAQ + Feedback (SASS Of ZenDesk)
   - ⭐️⭐️ OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
-  - ⭐️⭐️ GAS整体优化
 - Transaction 
   - 🐞pending tx 有一定可能性会丢失
   - 🐞tx 不间歇性出现会不停的页面刷新闪动情况（好像是多个 socket 连接引起的）
@@ -23,29 +27,26 @@
 
 ## 重要不紧急
 
-- Token
-   - ⭐️⭐️用户address上有什么token，就展示什么token,无需addCustomeToken功能（tokenList ux 需对应调整）
 - Transaction 
    - ⭐️⭐️展示用户的空投等其他相关的 tx ，解决方案：不做新的分类，通过解析 extra data 对 空投 tx 做不同展示
    - ⭐️pending tx 需要重发的功能（部分failed tx 无法获取状态？）
-   - ⭐️cancelTx 优化：一个tx展示order所有相关token资产收入和支出tx
+   - ⭐️cancelTx 优化
 - Design
   - cancel tx icon 展示让人误解，以为是能点击的x号，需要调整
   - others tx icon 能否增加下，比如 airdrop icon
   - tx重发交互的设计
 - Airdrop
-  - ⭐️用户自定义空投 eth gas(同整站 GAS 体验的优化）
-  - ⭐️自动检测用户的eth余额，不够的话提醒用户
+  - ⭐️用户自定义空投 eth gas(整站 GAS 体验的优化）
+  - ⭐️自动检测用户的 eth 余额，不够的话提醒用户
 - Unlock
   - metamask connect 时间有时过长，体验需优化
   - keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
-- Other
-  - ⭐️Notification Center - 用户某些消息可能没看清，给用户一个查看所有提醒的功能
-  - ⭐️Ringinfo
 - Forms
   - Form表单布局整体优化：placeOrder,Convert,Transfer
   - Convert: amount input layout 非常不协调,但是整站是左右布局的
 - Ohters
+  - ⭐️Notification Center - 用户某些消息可能没看清，给用户一个查看所有提醒的功能
+  - ⭐️Ringinfo
   - token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
   - notfund路由
   - exception Page 501 502,404
@@ -75,6 +76,8 @@
 - ✅gas fee 加上法币估值
 - ✅transfer cancel 优化：cancel = 返回 上一页，不直接关闭
 
+#### PlaceOrder
+- ✅增加 LRC GAS,Total字段的法币显示
 
 #### Transaction
 
@@ -89,6 +92,8 @@
 - ✅优化DemoWallet的提醒
 - ✅优化突出wallet 类型的展示
 - ✅Unlock by Metamask  UX流程 和 UI 优化
+- ✅unlock wallet：时判断metamask未安装和锁定状态，直接在解锁按钮上提示用户
+- ✅metamask步骤优化：refresh 按钮的位置优化
 - ✅白名单
 - ✅Beta版交易限额设置
 
@@ -99,24 +104,21 @@
 - ✅增加 ticker trend component 控制行情红色绿色变化
 
 #### 其他
-
-- ✅增加 LRC GAS,Total字段的法币显示
+- ✅Feedback
 - ✅logo加上版本提示
 - ✅账号加上账号类型（Demo,Metamask）
 - ✅下单菜单中菜单数量过多，显示需要优化
-- ✅unlock wallet：时判断metamask未安装和锁定状态，直接在解锁按钮上提示用户
-- ✅修复视频背景并非全屏的bug
-- ✅ticker popover render
+- ✅🐞修复视频背景并非全屏的bug
+- ✅🐞ticker popover render
 - ✅balance socket render
 - ✅order locales bug
 - ✅portfolio 页面链接跳转
 - ✅ticker: price formatter
-- ✅token popover render bug
+- ✅🐞token popover render bug
 - ✅trend display red or green
-- ✅ticker: 只有一个参考市场的时候（第一个和第二个的margin有问题）
+- ✅🐞ticker: 只有一个参考市场的时候（第一个和第二个的margin有问题）
 - ✅按钮：部分按钮的大小是否过大？（设计师设计的比较大）
 - ✅Form：PlaceOrder 的布局，sell form 和 buy form 之间间距过大。
 - ✅Notification：error 和 success 颜色过于鲜艳
-- ✅左侧 token list的最大高度 和 右侧 tx的最大高度不一致
-- ✅未登录情况下，访问trade，返回home页
-- ✅metamask步骤优化：refresh 按钮的位置优化
+- ✅🐞左侧 token list的最大高度 和 右侧 tx的最大高度不一致
+- ✅🐞未登录情况下，访问trade，返回home页
