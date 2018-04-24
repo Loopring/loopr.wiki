@@ -39,6 +39,8 @@
 
 ## 重要不紧急
 
+- Locales
+  - 去重：按照 业务模块->数据结构 业务页面->UI元素 的逻辑 对文案进行抽象封装拆分，实现去重复用
 - Loopr3
   - Theme Container
   - Animation Container
@@ -68,6 +70,7 @@
 - Order & Fills
   - 🐞Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
   - 🐞Market Fills 的 filter 跟随 market 联动
+
 
 ## 不重要不紧急
 
