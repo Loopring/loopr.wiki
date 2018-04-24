@@ -26,11 +26,9 @@
 - Cancel Order
   - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
   - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
-
 - Transaction
-  - 🐞pending tx 部分无法返回
   - 🐞速度很快的切换token，transfer form 的 token 会出错
-  - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：好像是多个 socket 连接引起的）
+  - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：开发环境热更新导致生成多个 socket 连接同时更新同一组件）
 - Airdrop
   - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
 - Other
