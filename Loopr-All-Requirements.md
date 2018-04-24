@@ -1,10 +1,10 @@
-[Source](./Loopr-Requirements-Log)
+[Requirements logs from all channels  ](./Loopr-Requirements-Log)
 
 ## To Discuss
 - ⭐️⭐️ 深度和趋势图（Orderbook + Price chart）
 - ⭐️⭐️ GAS整体优化
 - ⭐️⭐️ Refresh & Unlock
-- ⭐️Token： 用户address上有什么token，就展示什么token 无需 addCustomToken + load token
+- ⭐️自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
 
 ## 重要且紧急
 - 5月1日发布 
@@ -12,17 +12,28 @@
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
   - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
   - ⭐️⭐️Content for release countdown
+- PlaceOrder
+  - ⭐️pirce input 提示价格对应的法币金额
+  - ⭐️amount input 显示最大金额
+  - ⭐️amount slider 和 amount input 数据联动
+- Orders & Fills
+  - ⭐️⭐️⭐️没有深度和没有趋势，用户无法下单，下单后只能傻等（对成交时间和结果无法预期）
+  - ⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，用户存在困惑
+  - ⭐️卖价0.0013 成交价 0.0014, LRC Fee不但没扣除，还增加了LRC分润。这种让用户惊喜的事情，应该更好传达给用户
+  - ⭐️成交后的 wallet 的 txs 流水非常多（很多很小）用户很困惑
+  - ⭐️order expired time for cancel order 的优化
+  - 🐞Orders 的 market 过滤 有时有效，有时无效
+- Cancel Order
+  - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
+  - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
 - Transaction
   - 🐞pending tx 部分无法返回
   - 🐞速度很快的切换token，transfer form 的 token 会出错
   - 🐞tx间歇性出现会页面不停刷新闪动情况（原因：好像是多个 socket 连接引起的）
 - Airdrop
   - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
-- PlaceOrder
-  - ⭐️pirce input 提示价格对应的法币金额
-  - ⭐️amount input 显示最大金额
-  - ⭐️amount slider 和 amount input 数据联动
-- Other  
+- Other
+  - 🐞🐞🐞网络请求时长很不稳定： TTFB 时间有时 几百毫秒，有时几十秒，后果十分严重（目前eth接口出现上述问题）
   - 🐞cloudfare 证书服务不稳定（目前找不到规律，表现的问题是：不用VPN无法打开loopr2）
   - 🐞证书缓存导致用户页面无法打开（目前本地无法复现这个问题）
 
