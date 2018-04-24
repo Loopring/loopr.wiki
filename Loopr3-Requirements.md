@@ -1,2 +1,2 @@
 
-- to discuss & confirm with relay for new fearures
+- to discuss & confirm with relay for new features
