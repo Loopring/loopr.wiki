@@ -1,22 +1,21 @@
 [Requirements logs from all channels  ](./Loopr-Requirements-Log)
 
 ## To Discuss
-- ⭐️⭐️ 深度和趋势图（Orderbook + Price chart）
-- ⭐️⭐️ GAS整体优化
-- ⭐️⭐️ Refresh & Unlock
-- ⭐️自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
 
+- ⭐️自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
 ## 重要且紧急
 - 5月1日发布 
-  - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改
-  - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
-  - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx 
-  - ⭐️⭐️PendingTx 优化：解决丢失和速度慢的问题
-  - ⭐️⭐️GAS 优化：GAS的快速自定义
+  - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改 @liyadong
+  - ⭐️⭐️深度和趋势图（Orderbook + Price chart） @houzongbao
+  - ⭐️⭐️GAS整体优化 @all
+  - ⭐️⭐️Refresh & Unlock @all 
+  - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk) @houzongbao
+  - ⭐️⭐️PendingTx 优化：解决丢失和速度慢的问题 @liyadong 
+  - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @wuxiaolu (relay反映有风险)
 - PlaceOrder
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
-  - ⭐️amount slider 和 amount input 数据联动
+  - ✅⭐️amount slider 和 amount input 数据联动
 - Orders & Fills
   - ⭐️⭐️⭐️没有深度和没有趋势，用户无法下单，下单后只能傻等（对成交时间和结果无法预期）
   - ⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，用户存在困惑
@@ -27,6 +26,7 @@
 - Cancel Order
   - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
   - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
+
 - Transaction
   - 🐞pending tx 部分无法返回
   - 🐞速度很快的切换token，transfer form 的 token 会出错
