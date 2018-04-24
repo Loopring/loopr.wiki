@@ -10,8 +10,9 @@
 - 5月1日发布 
   - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
-  - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx
-  - ⭐️⭐️Content for release countdown
+  - ⭐️⭐️OrderTx 优化：一个tx展示order所有相关token资产收入和支出tx 
+  - ⭐️⭐️PendingTx 优化：解决丢失和速度慢的问题
+  - ⭐️⭐️GAS 优化：GAS的快速自定义
 - PlaceOrder
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
