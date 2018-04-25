@@ -32,7 +32,6 @@
   - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
   - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
 - Other
-  - 🐞Unlock -> Lock -> 再次Unlock 之后，页面的状态有问题
   - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
   - 🐞🐞🐞cloudfare 证书服务不稳定
      - 导致结果1：间歇性网站无法访问
@@ -60,12 +59,16 @@
   - ⭐️用户自定义空投 eth gas(整站 GAS 体验的优化）
   - ⭐️自动检测用户的 eth 余额，不够的话提醒用户
 - Unlock
-  - metamask connect 时间有时过长，体验需优化
+  - metamask connect 时间有时过长，体验需优化（原因未知）
   - keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
 - Forms
+
   - Form表单布局整体优化：placeOrder,Convert,Transfer
   - Convert: amount input layout 非常不协调,但是整站是左右布局的
 - Ohters
+  - 🐞🐞Relay出问题之后
+    - request 层面对 timeout 进行出来，对错误进行catch并处理
+    - Unlock -> Lock -> 再次 Unlock 之后，页面登录状态有问题 （
   - ⭐️Notification Center - 用户某些消息可能没看清，给用户一个查看所有提醒的功能
   - ⭐️Ringinfo
   - token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
