@@ -10,8 +10,12 @@
   - ⭐️⭐️GAS整体优化 @all
   - ⭐️⭐️解决刷新后用户需要重新解锁的问题（方案：签名时再进行解锁）
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk) @houzongbao
-  - ⭐️⭐️PendingTx 优化：解决丢失和速度慢的问题 @liyadong 
+- Transaction
+  - ⭐️⭐️PendingTx 速度慢的问题 @liyadong （计时+重发）
+  - ⭐️⭐️PendingTx 丢失问题 @liyadong 
   - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @wuxiaolu (relay反映有风险)
+  - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：开发环境热更新导致生成多个 socket 连接同时更新同一组件）
+  - ✅⁉️🐞速度很快的切换token，transfer form 的 token 会出错 (目前无法重新，可能也是热更新问题)
 - PlaceOrder
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
@@ -27,9 +31,6 @@
 - Cancel Order
   - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
   - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
-- Transaction
-  - 🐞速度很快的切换token，transfer form 的 token 会出错
-  - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：开发环境热更新导致生成多个 socket 连接同时更新同一组件）
 - Airdrop
   - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
 - Other
