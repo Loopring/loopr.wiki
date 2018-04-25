@@ -11,7 +11,7 @@
   - ⭐️⭐️GAS整体优化 @all
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk) @houzongbao
 - Transaction
-  - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @wuxiaolu (relay反映有风险)
+  - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
   - ⭐️⭐️PendingTx 速度慢的问题 @liyadong （计时+重发）
   - ⭐️⭐️PendingTx 丢失问题 @liyadong 
   - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：开发环境热更新导致生成多个 socket 连接同时更新同一组件）
