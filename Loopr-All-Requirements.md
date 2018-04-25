@@ -1,8 +1,8 @@
 [Requirements logs from all channels  ](./Loopr-Requirements-Log)
 
 ## To Discuss
-
 - ⭐️自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
+
 ## 重要且紧急
 - 5月1日发布 
   - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改 @liyadong
@@ -20,7 +20,7 @@
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
   - ✅⭐️amount slider 和 amount input 数据联动
-  - 🐞price input 最后一位0无法输入
+  - ✅🐞price input 最后一位0无法输入
 - Orders & Fills
   - ⭐️⭐️⭐️没有深度和没有趋势，用户无法下单，下单后只能傻等（对成交时间和结果无法预期）
   - ⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，用户存在困惑
@@ -31,15 +31,16 @@
 - Cancel Order
   - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
   - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
-- Airdrop
-  - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
 - Other
+  - 🐞Airdrop 每次返回的空投结果都不一样(原因：负载均衡和request cookie)
   - 🐞🐞🐞网络请求时长很不稳定（经测试：问题已复现，VPN网络无论是socket/RPC/eth节点的请求时长都会大幅度增加）
   - 🐞cloudfare 证书服务不稳定（目前找不到规律，表现的问题是：不用VPN无法打开loopr2）
   - 🐞证书缓存导致用户页面无法打开（目前本地无法复现这个问题）
 
 ## 重要不紧急
 
+- 部分地方 RPC 网络请求合并
+  - placeOrder 时发送了4个rpc请求
 - Locales
   - 去重：按照 业务模块->数据结构 业务页面->UI元素 的逻辑 对文案进行抽象封装拆分，实现去重复用
 - Loopr3
