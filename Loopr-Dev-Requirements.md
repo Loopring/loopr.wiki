@@ -5,15 +5,15 @@
 
 ## 重要且紧急
 - 5月1日发布 
-  - ✅⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改 @liyadong
-  - ✅⭐️⭐️深度和成交记录（Orderbook + Trades History） @houzongbao
+  - ✅⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改 @duyongfeng
   - ✅⭐️⭐️解决刷新后用户需要重新解锁的问题（方案：签名时再进行解锁）@duyongfeng
+  - ⭐️⭐️深度和成交记录（Orderbook + Trades History） @houzongbao
   - ⭐️⭐️GAS整体优化 @all
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk) @houzongbao
 - Transaction
+  - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @wuxiaolu (relay反映有风险)
   - ⭐️⭐️PendingTx 速度慢的问题 @liyadong （计时+重发）
   - ⭐️⭐️PendingTx 丢失问题 @liyadong 
-  - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @wuxiaolu (relay反映有风险)
   - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：开发环境热更新导致生成多个 socket 连接同时更新同一组件）
   - ✅⁉️🐞速度很快的切换token，transfer form 的 token 会出错 (目前无法重新，可能也是热更新问题)
 - PlaceOrder
@@ -22,7 +22,6 @@
   - ✅⭐️amount slider 和 amount input 数据联动
   - ✅🐞price input 最后一位0无法输入
 - Orders & Fills
-  - ⭐️⭐️⭐️没有深度和没有趋势，用户无法下单，下单后只能傻等（对成交时间和结果无法预期）
   - ⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，用户存在困惑
   - ⭐️卖价0.0013 成交价 0.0014, LRC Fee不但没扣除，还增加了LRC分润。这种让用户惊喜的事情，应该更好传达给用户
   - ⭐️成交后的 wallet 的 txs 流水非常多（很多很小）用户很困惑
