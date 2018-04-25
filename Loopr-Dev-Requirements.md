@@ -5,10 +5,10 @@
 
 ## 重要且紧急
 - 5月1日发布 
-  - ⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改 @liyadong
-  - ⭐️⭐️深度和趋势图（Orderbook + Price chart） @houzongbao
+  - ✅⭐️⭐️开放市场+市场对，市场的参考价和参考行情要修改 @liyadong
+  - ✅⭐️⭐️深度和成交记录（Orderbook + Trades History） @houzongbao
+  - ✅⭐️⭐️解决刷新后用户需要重新解锁的问题（方案：签名时再进行解锁）@duyongfeng
   - ⭐️⭐️GAS整体优化 @all
-  - ⭐️⭐️解决刷新后用户需要重新解锁的问题（方案：签名时再进行解锁）
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk) @houzongbao
 - Transaction
   - ⭐️⭐️PendingTx 速度慢的问题 @liyadong （计时+重发）
