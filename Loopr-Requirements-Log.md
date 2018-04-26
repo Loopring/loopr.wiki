@@ -1,7 +1,6 @@
 
 #### 0426 
-
-- 
+- 顶部导航全部删除（点击 logo 无需返回 home页面）
 - order detail  modal 太宽
 - notification theme 修改为深色
 - 我们assets对没有配置的token做了过滤不显示，order和trade里没有做过滤，导致如果测试时或去掉一个token可能会在order里报错，我们有时间时把order trade也过滤一下
