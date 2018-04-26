@@ -1,4 +1,12 @@
 
+#### 0426 
+
+- 
+- order detail  modal 太宽
+- notification theme 修改为深色
+- 我们assets对没有配置的token做了过滤不显示，order和trade里没有做过滤，导致如果测试时或去掉一个token可能会在order里报错，我们有时间时把order trade也过滤一下
+
+
 #### 0423 Place Order Test
 
 - 🐞🐞🐞网络请求时长很不稳定： TTFB 时间有时 几百毫秒，有时几十秒 （目前 eth 接口出现上述问题）
