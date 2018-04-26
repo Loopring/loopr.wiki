@@ -1,5 +1,6 @@
 
 #### 0426 
+- Notification 里的按钮突出效果（primary）
 - 顶部导航全部删除（点击 logo 无需返回 home页面）
 - order detail  modal 太宽
 - notification theme 修改为深色
