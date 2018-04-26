@@ -1,6 +1,8 @@
 
 #### 0426 
 - Notification 里的按钮突出效果（primary）
+- orderList status 筛选框 和 all-sell-buy 一样 radio模式，不是下拉菜单模式，缺少 all 模式
+- order list 的 status 列 和 time 列 都放到最后（非常同意）
 - 顶部导航全部删除（点击 logo 无需返回 home页面）
 - order detail  modal 太宽
 - notification theme 修改为深色
