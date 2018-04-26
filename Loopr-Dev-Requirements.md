@@ -19,6 +19,7 @@
 - PlaceOrder
   - ⭐️pirce input 提示价格对应的法币金额
   - ⭐️amount input 显示最大金额
+  - ⭐️token balance
   - ✅⭐️amount slider 和 amount input 数据联动
   - ✅🐞price input 最后一位0无法输入
 - Orders & Fills
