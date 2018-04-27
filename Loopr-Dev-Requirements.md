@@ -32,6 +32,7 @@
   - ✅优化1：提示用户cancel需要消耗gas，并自动设置系统推荐的最佳gas fee ,展示给用户
   - ✅优化2：提示订单多长时间之后会自动取消
   - ✅优化3：order expired time 在 order list 中强化
+  - ⏰⭐️⭐️⭐️内容优化：告诉用户这个钱花的是值得的（与中心化交易所相比）
 - Airdrop
   - 按钮默认可点击
   - button的loading状态
