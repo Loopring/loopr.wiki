@@ -13,13 +13,13 @@
 - Transaction
   - ⭐️⭐️OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
   - ⭐️⭐️PendingTx 速度慢的问题 @liyadong （计时+重发）
-  - ⭐️⭐️PendingTx 丢失问题 @liyadong 
+  - ⭐️⭐️PendingTx 丢失问题 @liyadong
   - ✅🐞tx间歇性出现会页面不停刷新闪动情况（原因：开发环境热更新导致生成多个 socket 连接同时更新同一组件）
   - ✅⁉️🐞速度很快的切换token，transfer form 的 token 会出错 (目前无法重新，可能也是热更新问题)
 - PlaceOrder
-  - ⭐️pirce input 提示价格对应的法币金额
-  - ⭐️amount input 显示最大金额
-  - ⭐️token balance
+  - ✅⭐️pirce input 提示价格对应的法币金额
+  - ✅⭐️amount input 显示最大金额
+  - ✅⭐️token balance
   - ✅⭐️amount slider 和 amount input 数据联动
   - ✅🐞price input 最后一位0无法输入
 - Orders & Fills
