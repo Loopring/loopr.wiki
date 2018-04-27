@@ -23,12 +23,15 @@
   - ✅⭐️amount slider 和 amount input 数据联动
   - ✅🐞price input 最后一位0无法输入
 - Orders & Fills
-  - ✅⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，用户存在困惑
-  - ⭐️order expired time for cancel order 的优化
   - 🐞Orders 的 market 过滤 有时有效，有时无效,默认展示 opened order. 状态改为 opened + history ？
+  - ✅⭐️修改 order list 的内容展示，合并相关列
+  - ✅⭐️order 的 LRC Fee 和 fill 的 LRC Fee 不一样，用户存在困惑
 - Cancel Order
-  - ⭐️⭐️用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
-  - ⭐️⭐️用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
+  - 问题1：用户预期是：立即撤单成功。实际结果是：可能等待几十分钟（pending），订单还没取消(方案：UX优化)
+  - 问题2：用户预期是：免费取消成功。实际结果是：撤单花了1+美元。用户难以接受撤单需要付费，而且成本很高(方案：内容+UX优化+GAS优化)
+  - ✅优化1：提示用户cancel需要消耗gas，并自动设置系统推荐的最佳gas fee ,展示给用户
+  - ✅优化2：提示订单多长时间之后会自动取消
+  - ✅优化3：order expired time 在 order list 中强化
 - Airdrop
   - 按钮默认可点击
   - button的loading状态
