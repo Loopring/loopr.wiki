@@ -1,4 +1,30 @@
+
+
+
 #### 0428 真实测试反馈
+
+前端
+- 风险：PendingTx + Balance (transfer convert)
+- 风险：place order
+- 风险：cancel order
+
+- 交互：order list status：参考币安
+- 交互：order list 
+- 交互：隐藏 order book 
+- 交互：trade 入口的引导，暂定：user-guide
+- 交互：cancel order 的 小延迟
+- 交互：order history 点击下单
+- 交互：部分 error notification 的自动消失
+- UI：notification 按钮
+- UI：交易页ticker 过宽，内容过于稀疏
+
+
+
+
+
+
+
+
 
 - 账户余额问题
 - eth节点网络访问速度慢问题
