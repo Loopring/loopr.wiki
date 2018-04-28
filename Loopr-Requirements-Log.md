@@ -7,7 +7,7 @@
 - 风险：PendingTx + Balance (transfer convert)
 - 风险：place order
 - 风险：cancel order
-
+- 功能：transaction not fund 处理
 - 交互：order list status：参考币安
 - 交互：order list 
 - 交互：隐藏 order book 
@@ -17,6 +17,18 @@
 - 交互：部分 error notification 的自动消失
 - UI：notification 按钮
 - UI：交易页ticker 过宽，内容过于稀疏
+
+relay
+- bug
+  - transaction 数据接口问题
+  - orderbook 的业务逻辑问题（深度计算）
+  - trades history问题
+  - eth 网络请求非常不稳定
+- todo
+  - order tx 功能
+  - xx
+
+ 
 
 
 
