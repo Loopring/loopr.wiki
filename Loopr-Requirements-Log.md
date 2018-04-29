@@ -12,13 +12,27 @@ relay
   - transaction 数据接口问题
   - orderbook 的业务逻辑问题（深度计算）
   - eth 网络请求非常不稳定
-- todo
   - order tx 功能
-前端
-- ⭐️⭐️tokone余额不足的信息展示
-- ⭐️⭐️订单页的解锁跳转
-- ⭐️⭐️订单页orderbook的显示
-- ⭐️⭐️所有的border
+
+
+
+
+- 前端
+- ⭐️⭐️tokone余额不足的数据统计 @liyadong @houzongbao
+- ⭐️⭐️tokone余额不足的订单展示 @huozognbao liyadong
+- ⭐️⭐️交易页解锁之后的跳转 @duyongfeng
+- ⭐️⭐️trades新接口的调整和显示 @duyongfeng
+- ⭐️⭐️orderbook的显示 @houzongbao
+- 其他
+  - order接口的异常处理 @houzongbao
+  - tx接口的异常处理 @houzongbao
+- 待定
+  - cancel order 的bug
+  - order book click
+
+
+
+- 所有的border
 - 风险：PendingTx + Balance (transfer convert)
 - 风险：place order
 - 风险：cancel order
