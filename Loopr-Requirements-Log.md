@@ -6,7 +6,7 @@
    - 比如 order book 的问题
 - 思考：是否实现 刷新不丢弃 private key，跟东哥反映下
 - metamask无法下载（是否提示需要VPN）
-- metamask很多用户即使下载了，metamask 也不会使用
+- metamask很多用户即使下载了，metamask 也不会使用(convert,placeoder,bindairdrop后只会瞎等)
 - 目前很多流程还是很繁琐：听说可以买VITE->交易所提币->下单->观察者模式->解锁->下载metmask->无法下载（或者不会玩）
 - 助记词的问题（不知道怎么选？）
 
@@ -42,6 +42,8 @@
   - 交互：部分 error notification 的自动消失
   - UI：notification 按钮
   - 国旗下拉列表加上文字
+  - 🐞私钥登录方式的状态显示不正确
+  - 🐞演示账号登录-退出0在
 
 #### 0427 设计需求反馈
 
