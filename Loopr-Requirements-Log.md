@@ -1,9 +1,24 @@
 
 
 
-#### 0428 真实测试反馈
+#### 0429 真实测试反馈
 
+relay
+- bug
+  - 账户余额不足问题
+  - 深度问题
+  - trades 问题
+  - orders接口
+  - transaction 数据接口问题
+  - orderbook 的业务逻辑问题（深度计算）
+  - eth 网络请求非常不稳定
+- todo
+  - order tx 功能
 前端
+- ⭐️⭐️tokone余额不足的信息展示
+- ⭐️⭐️订单页的解锁跳转
+- ⭐️⭐️订单页orderbook的显示
+- ⭐️⭐️所有的border
 - 风险：PendingTx + Balance (transfer convert)
 - 风险：place order
 - 风险：cancel order
@@ -18,15 +33,7 @@
 - UI：notification 按钮
 - UI：交易页ticker 过宽，内容过于稀疏
 
-relay
-- bug
-  - transaction 数据接口问题
-  - orderbook 的业务逻辑问题（深度计算）
-  - trades history问题
-  - eth 网络请求非常不稳定
-- todo
-  - order tx 功能
-  - xx
+
 
  
 
