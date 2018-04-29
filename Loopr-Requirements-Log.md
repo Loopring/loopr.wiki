@@ -1,80 +1,36 @@
+#### 0429 relay
 
-
-
-#### 0429 真实测试反馈
-
-relay
-- bug
-  - 账户余额不足问题
-  - 深度问题
-  - trades 问题
-  - orders接口
+  - 账户余额数据不正确问题
+  - 深度问题（过滤一些无效的深度）
   - transaction 数据接口问题
-  - orderbook 的业务逻辑问题（深度计算）
-  - eth 网络请求非常不稳定
+  - 网络请求非常不稳定（eth请求，order rpc）
+  - pending tx 问题
   - order tx 功能
 
+#### 0429 前端
 
-
-
-- 前端
-- ⭐️⭐️tokone余额不足的数据统计 @liyadong @houzongbao
-- ⭐️⭐️tokone余额不足的订单展示 @huozognbao liyadong
-- ⭐️⭐️交易页解锁之后的跳转 @duyongfeng
-- ⭐️⭐️trades新接口的调整和显示 @duyongfeng
-- ⭐️⭐️orderbook的显示 @houzongbao
+- ✅⭐️⭐️tokone余额不足的数据统计 @liyadong @houzongbao
+- ✅⭐️⭐️tokone余额不足的订单展示 @huozognbao liyadong
+- ✅⭐️⭐️交易页解锁之后的跳转 @duyongfeng
+- ✅⭐️⭐️trades新接口的调整和显示 @duyongfeng
+- ✅⭐️⭐️orderbook的前端处理 @houzongbao
 - 其他
-  - order接口的异常处理 @houzongbao
-  - tx接口的异常处理 @houzongbao
-- 待定
-  - cancel order 的bug
-  - order book click
-
-
-
-- 所有的border
-- 风险：PendingTx + Balance (transfer convert)
-- 风险：place order
-- 风险：cancel order
-- 功能：transaction not fund 处理
-- 交互：order list status：参考币安
-- 交互：order list 
-- 交互：隐藏 order book 
-- 交互：trade 入口的引导，暂定：user-guide
-- 交互：cancel order 的 小延迟
-- 交互：order history 点击下单
-- 交互：部分 error notification 的自动消失
-- UI：notification 按钮
-- UI：交易页ticker 过宽，内容过于稀疏
-
-
-
- 
-
-
-
-
-
-
-
-
-
-- 账户余额问题
-- eth节点网络访问速度慢问题
-- 连续点击问题
-- 确认速度问题
-- pendingtx 不失败的问题
-- 深度显示问题
-
-
-
+  - ✅order接口的异常处理 @houzongbao
+  - ✅tx接口的异常处理 @houzongbao
+  - ✅UI border
+  - ✅UI language 国旗
+- 低优先级延期处理
+  - 交互：order list status：参考币安或 默认 opened
+  - 交互：cancel order 的 UI 小延迟
+  - 交互：order history 点击下单
+  - UI：交易页ticker 过宽，内容过于稀疏
+  - 交互：trade 入口的引导，暂定：user-guide
+  - 交互：部分 error notification 的自动消失
+  - UI：notification 按钮
 
 #### 0427 设计需求反馈
 
-- xx
-- xx
-- xx
-
+@shuhong
 
 
 #### 0427 开发
