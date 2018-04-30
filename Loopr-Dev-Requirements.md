@@ -5,7 +5,9 @@
 #### 不重要但紧急(tiny)
   - 🐞演示账号登录-退出-再登录（登录状态显示不对）
   - 🐞私钥登录方式的状态显示不正确
-  - [其他]build文件压缩
+  - 🐞私钥登录方式的状态显示不正确
+  - ⭐️[其他]build文件压缩
+  - ⭐️[其他]coin icon优化
   - [order]order list status：参考币安（两大类）或 默认 opened
   - [order]cancel order 的 UI 小延迟
   - [placeOrder]order book 点击深度价格，自动设置表单价格
@@ -24,16 +26,19 @@
   - ⭐️⭐️⭐️[unlock]metamask
   - ⭐️[unlock]刷新页面需解锁和安全模式
   - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
+  - 🐞[Token][token]的显示
   - ⭐️[commonService]GAS整体优化
-  - ⭐️[Transaction][relay] OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
-  - ⭐️[Transaction][relay] extra data 解析
-  - ⭐️[token][relay]自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
-- 内容
+  - [Transaction][relay] OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
+  - [Transaction][relay] extra data 解析
+  - [Token][relay]自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
+- 内容（社区里天天问的内容）
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
-  - ⭐️解锁和安全
-  - ⭐️交易入口
-  - ⭐️WETH转换
-  - ⭐️取消订单提示：告诉用户这个为什么取消订单要付费？付费取消订单你能够得到什么好处（对比中心化交易所）
+  - ⭐️各种公告和周报的同步
+  - ⭐️解锁方面的引导
+  - ⭐️交易的引导（Weth，LRCFee）
+    - ⭐️WETH转换
+      - ⭐️取消订单提示：告诉用户这个为什么取消订单要付费？付费取消订单你能够得到什么好处（对比中心化交易所）
+  - ⭐️上币介绍
 
 - 其他
   - 🐞[relay]网络不稳定（网站访问和接口请求稳定）原因推测：
