@@ -14,7 +14,6 @@
   - [UI][ticker]交易页ticker 过宽，内容过于稀疏
   - [UI][form]placeOrder,Convert,Transfer
   - [UI][form]Convert form amount input layout 非常不协调,但是整站是左右布局的
-  - [UX][Notification]Convert: amount input layout 非常不协调,但是整站是左右布局的
   - [UX][Notification]部分 error notification 的自动消失
   - [UI]notification 按钮颜色（没使用alert-btn 或者没有加上）
   - [UI]国旗下拉列表加上文字
@@ -26,11 +25,12 @@
   - ⭐️⭐️⭐️[unlock]metamask
   - ⭐️[unlock]刷新页面需解锁和安全模式
   - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
-  - 🐞[Token][token]的显示
+  - 🐞[Token][token]的显示和过滤逻辑
+  - 🐞🐞[Token][transfer]转账的金额大于实际金额 （数据的部分格式化应该不应该在组件层完成）
   - ⭐️[commonService]GAS整体优化
-  - [Transaction][relay] OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
+  - [Transaction][relay] OrderTx 合并优化
   - [Transaction][relay] extra data 解析
-  - [Token][relay]自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
+  - [Token][relay]自动检测address上的已有的token,无需自定义添加（全量 tx 记录？）
 - 内容（社区里天天问的内容）
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
   - ⭐️各种公告和周报的同步
