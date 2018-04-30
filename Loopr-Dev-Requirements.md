@@ -19,21 +19,22 @@
 
 ## 重要且紧急 6月
 
+- 功能
+  - ⭐️⭐️⭐️[unlock]助记词
+  - ⭐️⭐️⭐️[unlock]metamask
+  - ⭐️[unlock]刷新页面需解锁和安全模式
+  - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
+  - ⭐️[commonService]GAS整体优化
+  - ⭐️[Transaction][relay] OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
+  - ⭐️[Transaction][relay] extra data 解析
+  - ⭐️[token][relay]自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
 - 内容
   - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
   - ⭐️解锁和安全
   - ⭐️交易入口
   - ⭐️WETH转换
   - ⭐️取消订单提示：告诉用户这个为什么取消订单要付费？付费取消订单你能够得到什么好处（对比中心化交易所）
-- 功能
-  - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
-  - ⭐️[Transaction][relay] OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
-  - ⭐️[Transaction][relay] extra data 解析
-  - ⭐️[token][relay]自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
-  - ⭐️[commonService]GAS整体优化
-  - ⭐️[unlock]助记词
-  - ⭐️[unlock]metamask
-  - ⭐️[unlock]刷新页面需解锁 和安全模式
+
 - 其他
   - 🐞[relay]网络不稳定（网站访问和接口请求稳定）原因推测：
   - 🐞[relay]证书缓存导致用户页面无法打开（只能删除缓存解决，目前本地无法复现这个问题）
