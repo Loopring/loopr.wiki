@@ -33,17 +33,6 @@
   - ✅tx接口的异常处理 @houzongbao
   - ✅UI border
   - ✅UI language 国旗
-- 低优先级延期处理
-  - 交互：order list status：参考币安或 默认 opened
-  - 交互：cancel order 的 UI 小延迟
-  - 交互：order history 点击下单
-  - UI：交易页ticker 过宽，内容过于稀疏
-  - 交互：trade 入口的引导，暂定：user-guide
-  - 交互：部分 error notification 的自动消失
-  - UI：notification 按钮
-  - 国旗下拉列表加上文字
-  - 🐞私钥登录方式的状态显示不正确
-  - 🐞演示账号登录-退出0在
 
 #### 0427 设计需求反馈
 
