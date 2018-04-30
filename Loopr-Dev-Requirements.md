@@ -2,18 +2,39 @@
 
 ## To Discuss
 
+#### 不重要但紧急
+
+
+  - [order]order list status：参考币安（两大类）或 默认 opened
+  - [order]cancel order 的 UI 小延迟
+  - [placeOrder]order book 点击深度价格，自动设置表单价格
+  - [UI][ticker]交易页ticker 过宽，内容过于稀疏
+  - [UI][form]placeOrder,Convert,Transfer
+  - [UI][]Convert: amount input layout 非常不协调,但是整站是左右布局的
+
+  - 交互：部分 error notification 的自动消失
+  - UI：notification 按钮
+  - 国旗下拉列表加上文字
+  - 🐞私钥登录方式的状态显示不正确
+  - 🐞演示账号登录-退出0在
 
 ## 重要且紧急 6月
 
 - 内容
-  - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk) @houzongbao
-  - ⭐️取消订单提示：告诉用户这个为什么取消订单要付费？付费取消订单你能够得到什么好处（对比中心化交易所）？
+  - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
+  - ⭐️解锁和安全
+  - ⭐️交易入口
+  - ⭐️WETH转换
+  - ⭐️取消订单提示：告诉用户这个为什么取消订单要付费？付费取消订单你能够得到什么好处（对比中心化交易所）
 - 功能
   - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
   - ⭐️[Transaction][relay] OrderTx 合并优化：一个tx展示order所有相关token资产收入和支出tx @houzongbao @liyaodong
   - ⭐️[Transaction][relay] extra data 解析
   - ⭐️[token][relay]自动检测address上的已有的token,无需自定义添加（方案：全量 tx 记录？）
-  - ⭐️[基础]GAS整体优化
+  - ⭐️[commonService]GAS整体优化
+  - ⭐️[unlock]助记词
+  - ⭐️[unlock]metamask
+  - ⭐️[unlock]刷新页面需解锁 和安全模式
 - 其他
   - 🐞[relay]网络不稳定（网站访问和接口请求稳定）原因推测：
   - 🐞[relay]证书缓存导致用户页面无法打开（只能删除缓存解决，目前本地无法复现这个问题）
@@ -74,22 +95,18 @@
 - Unlock
   - metamask connect 时间有时过长，体验需优化（原因未知）
   - keystore unlock 时间有时很长，体验优化（privatekey 解析后置？）
-- Forms
-
-  - Form表单布局整体优化：placeOrder,Convert,Transfer
-  - Convert: amount input layout 非常不协调,但是整站是左右布局的
 - Ohters
   - 🐞🐞Relay出问题之后
     - request 层面对 timeout 进行出来，对错误进行catch并处理
-    - Unlock -> Lock -> 再次 Unlock 之后，页面登录状态有问题 （
+    - ✅Unlock -> Lock -> 再次 Unlock 之后，页面登录状态有问题 （
   - ⭐️Notification Center - 用户某些消息可能没看清，给用户一个查看所有提醒的功能
   - ⭐️Ringinfo
   - token fm 目前是 toFixed ，自动四舍五入，不友好。应该是不四舍五入的保留小数位数
   - notfund路由
   - exception Page 501 502,404
 - Order & Fills
-  - 🐞Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
-  - 🐞Market Fills 的 filter 跟随 market 联动
+  - ✅🐞Orders 的 filter 跟随market的联动（如果手动切换过过滤条件后，就发现不会自动联动改变了）
+  - ✅🐞Market Fills 的 filter 跟随 market 联动
 
 
 ## 不重要不紧急
@@ -98,7 +115,7 @@
 - 配置从本地转移到Server：例如支持的tokens，目前都是本地，一旦调整，就要重新发布app
 - setting trading：各个设置选项，需要添加 tip 文案 
 - setting relay input 长度 （内容显示不全，并且没有对齐）
-- 订单列表展示 expired time
+- ⭐️订单列表展示 expired time
 - Fonts：中文情况下，字体显示不友好
 - 字体大小：placeholder 字体和整体不一致
 - slider：是否设置最小step 5或者10，帮助用户决策，减少点击时的误差
