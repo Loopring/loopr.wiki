@@ -5,6 +5,7 @@
 #### 不重要但紧急(tiny)
   - 🐞演示账号登录-退出-再登录（登录状态显示不对）
   - 🐞私钥登录方式的状态显示不正确
+  - [其他]build文件压缩
   - [order]order list status：参考币安（两大类）或 默认 opened
   - [order]cancel order 的 UI 小延迟
   - [placeOrder]order book 点击深度价格，自动设置表单价格
@@ -13,7 +14,7 @@
   - [UI][form]Convert form amount input layout 非常不协调,但是整站是左右布局的
   - [UX][Notification]Convert: amount input layout 非常不协调,但是整站是左右布局的
   - [UX][Notification]部分 error notification 的自动消失
-  - [UI]：notification 按钮
+  - [UI]notification 按钮颜色（没使用alert-btn 或者没有加上）
   - [UI]国旗下拉列表加上文字
 
 ## 重要且紧急 6月
