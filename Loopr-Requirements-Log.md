@@ -1,13 +1,13 @@
 #### 0501 需求收集
 
 - 🐞🐞place order ：price input 的默认值
+- ⭐️⭐️place order 下单后数据清空问题
 - ⭐️⭐️metamask 通信时间有点长
+- ⭐️⭐️因为以太节点网络时间过长导致下单授权没发出问题（授权状态是不在token list页面显示以下？）
 - place order ：数字格式化（国际化）
 - wallet页面增加trade入口
 - token 余额不足提示（一闪一闪）
 - select(全部)
-
-
 
 #### 0429新的反馈
 
