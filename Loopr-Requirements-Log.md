@@ -1,6 +1,8 @@
 #### 0503 需求收集
 
-- 深度加入 LRC Fee (深度合并，LrcFee 合并)
+- 深度 
+   - 加入 LRC Fee (深度合并，LrcFee 合并)
+   - 加入 address?
 - trades history 有颜色
 - 下单可以标记（李涛需要）（低优先级）
 - metamask 请求发送
