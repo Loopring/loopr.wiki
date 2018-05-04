@@ -5,7 +5,7 @@
 #### 不重要但紧急(tiny)
   - 🐞演示账号登录-退出-再登录（登录状态显示不对）
   - ✅🐞私钥登录方式的状态显示不正确
-  - ⭐️[其他]build文件压缩
+  - ✅⭐️[其他]build文件压缩
   - ⭐️[其他]coin icon优化
   - [order]order list status：参考币安（两大类）或 默认 opened
   - [order]cancel order 的 UI 小延迟
