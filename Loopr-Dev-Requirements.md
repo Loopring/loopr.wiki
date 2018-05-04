@@ -1,6 +1,42 @@
 [Requirements logs from all channels  ](./Loopr-Requirements-Log)
 
-## To Discuss
+
+
+## 重要且紧急 6月 Loopr3
+
+- [Container] DataContainers
+- [Container] SocketContainer
+- [Formatter]
+- [MathJS]
+- [Chart] HighChart / ECharts
+
+## 重要且紧急 6月 Loopr2
+
+- [运营] 没有深度怎么办？
+- [运营] 上什么币，怎么把ICO 私募资源拉过来
+- [交易] 无法撮合的几个问题：账户余额不足提示，token 授权不足提醒
+- [交易] OrderBook展示问题
+- [交易] 撮合速度问题和撮合时间：订单撮合状态的问题
+- [交易] 下单输入问题：Price Input + LRC Fee
+- [账户] Metamask 问题
+- [账户] 助记词问题
+- [账户] unlock 页面的设计问题
+- [账户] 刷新页面需解锁和安全模式
+- [账户] 观察模式的解锁问题
+- [Token]GAS整体优化
+- 其他
+  - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
+  - 🐞[Token][token]的显示和过滤逻辑
+  - [Token][relay]自动检测address上的已有的token,无需自定义添加（全量 tx 记录？）
+  - ✅🐞🐞[Token][transfer]转账的金额大于实际金额 （数据的部分格式化应该不应该在组件层完成）
+  - [Transaction][relay] OrderTx 合并优化
+  - [Transaction][relay] extra data 解析
+
+
+
+- 其他
+  - ✅🐞[relay]网络不稳定（网站访问和接口请求稳定）原因推测：
+  - ✅🐞[relay]证书缓存导致用户页面无法打开（只能删除缓存解决，目前本地无法复现这个问题）
 
 #### 不重要但紧急(tiny)
   - 🐞演示账号登录-退出-再登录（登录状态显示不对）
@@ -17,29 +53,7 @@
   - [UI]notification 按钮颜色（没使用alert-btn 或者没有加上）
   - [UI]国旗下拉列表加上文字
 
-## 重要且紧急 6月
-  - ⭐️⭐️⭐️[unlock]助记词
-  - ⭐️⭐️⭐️[unlock]metamask
-  - ⭐️[unlock]刷新页面需解锁和安全模式
-  - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
-  - 🐞[Token][token]的显示和过滤逻辑
-  - 🐞🐞[Token][transfer]转账的金额大于实际金额 （数据的部分格式化应该不应该在组件层完成）
-  - ⭐️[commonService]GAS整体优化
-  - [Transaction][relay] OrderTx 合并优化
-  - [Transaction][relay] extra data 解析
-  - [Token][relay]自动检测address上的已有的token,无需自定义添加（全量 tx 记录？）
-- 内容（社区里天天问的内容）
-  - ⭐️⭐️HelpCenter + FAQ + Feedback (方案：Sass Of ZenDesk)
-  - ⭐️各种公告和周报的同步
-  - ⭐️解锁方面的引导
-  - ⭐️交易的引导（Weth，LRCFee）
-    - ⭐️WETH转换
-      - ⭐️取消订单提示：告诉用户这个为什么取消订单要付费？付费取消订单你能够得到什么好处（对比中心化交易所）
-  - ⭐️上币介绍
 
-- 其他
-  - ✅🐞[relay]网络不稳定（网站访问和接口请求稳定）原因推测：
-  - ✅🐞[relay]证书缓存导致用户页面无法打开（只能删除缓存解决，目前本地无法复现这个问题）
 
 
 ## 重要且紧急：里程碑 5月1日
