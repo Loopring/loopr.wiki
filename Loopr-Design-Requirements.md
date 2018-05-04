@@ -1,18 +1,21 @@
 
-## 页面开发优先级
+
+## 关键设计
+
+- OrderBook 两种模式
+- 表单页：所有的表单的布局和样式进行规范和统一
+- 确认页：所有的确认页保持规范
+- 详情页：所有的详情页保持统一
+- 组件：Notification & Alert
+- 交互：Modal & Panel
 
 
-- ⭐️⭐️⭐️Trade mainpage
-- ⭐️⭐️Send subpage
-- ⭐️⭐️TxDetail subpage
-- ⭐️⭐️PlaceOrderConfirm subpage
-- ⭐️⭐️OrderDetail subpage
-- ⭐️Unlock page
-- todo
+## 页面细节
+
+- Ticker
 
 
 ## 页面列表
-
 - 钱包页
   - 发送页
   - 发送确认页
@@ -39,6 +42,12 @@
   - 私钥
   - Keystore
 - 投资分析页:待定
-- 常用组件
-   - Notification
-   - Alert
+
+
+
+
+
+
+
+
+
