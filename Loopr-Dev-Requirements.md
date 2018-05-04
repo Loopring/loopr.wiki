@@ -6,6 +6,7 @@
 
 - [Container] DataContainers
 - [Container] SocketContainer
+- [Container] ThemeContainer
 - [Formatter]
 - [MathJS]
 - [Chart] HighChart / ECharts
