@@ -1,5 +1,7 @@
 #### 0503 需求收集
 
+- Cookie 钱包声明
+   - https://etherscan.io/terms#cookiestatement
 - 深度 
    - 加入 LRC Fee (深度合并，LrcFee 合并)
    - 加入 address?
