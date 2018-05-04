@@ -2,9 +2,13 @@
 
 - Cookie 钱包声明
    - https://etherscan.io/terms#cookiestatement
-- 深度 
-   - 加入 LRC Fee (深度合并，LrcFee 合并)
-   - 加入 address?
+- 深度 两种显示模式
+   - 传统交易所的order book: price,amount,total，深度合并
+   - 路印的order boook：price,amount,total，LrcFee,address,ttl等
+- 怎么让用户快速兑换 LRC 呢？全网平均价？
+   - 参考币安
+- 如果一个订单的撮合状态的展示：为撮合，在撮合，撮合完成，转账中
+
 - trades history 有颜色
 - 下单可以标记（李涛需要）（低优先级）
 - metamask 请求发送 转为本地 node
