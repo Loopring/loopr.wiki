@@ -1,15 +1,25 @@
 [Requirements logs from all channels  ](./Loopr-Requirements-Log)
 
+## 重要且紧急 6月 Circulr
 
-
-## 重要且紧急 6月 Loopr3
-
+让书鸿参与到 React Css 开发中
+- [Structure] Components & Routes & CSS
+将数据存储逻辑和UI组件进一步分离
+- [Contianer] FormContianer
 - [Container] DataContainers
 - [Container] SocketContainer
 - [Container] ThemeContainer
-- [Formatter]
-- [MathJS]
+将业务计算逻辑和UI组件进一步分离
+- [Formatter] TxFormatter
+- [Formatter] OrderFormatter
+- [Formatter] TokenFormatter
+- [Formatter] TickerFormatter
+封装交互通用组件
 - [Chart] HighChart / ECharts
+- [Animation] Modal/Panel/Alert/Notification
+- [Data]List/Table
+
+
 
 ## 重要且紧急 6月 Loopr2
 
