@@ -12,6 +12,7 @@
 - [placeOrder][trades] 展示分润 和 LRC Fee 和 成交时间
 - [placeOrder][orderbook] 展示 LRC Fee
 - [placeOrder][ui]三列+MyOrdesMyTrades
+- [Global]程序出错后怎么跳转到异常页面
 
 
 #### 0503 需求和想法
