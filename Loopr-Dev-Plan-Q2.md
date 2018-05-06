@@ -37,7 +37,15 @@
 
 #### Loopr2
 
-- TODO
+- imtoken 助记词
+- tx 和  order tx
+- 交易页面大优化
+- ETH gas 优化
+- LRC Fee 优化
+- Faq强化 和 问题反馈
+
+
+
 
 
 
