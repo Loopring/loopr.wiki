@@ -1,4 +1,8 @@
-#### 0503 需求收集
+#### 0504~06 需求和想法
+
+- tx 显示 gas ，并且显示gas是谁支付的！！！ 这个信息简直太重要了！
+
+#### 0503 需求和想法
 
 - Cookie 钱包声明
    - https://etherscan.io/terms#cookiestatement
