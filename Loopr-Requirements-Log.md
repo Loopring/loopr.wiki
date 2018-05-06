@@ -1,8 +1,18 @@
 #### 0504~06 需求和想法
 
-- tx 显示 gas ，并且显示gas是谁支付的！！！ 这个信息简直太重要了！
-- trade 列表处 价格展示下单价和成交价，LRC Fee 展示预估和实际计算
-- 关于下单金额和深度的显示，后续的操作的智能显示问题
+- [txs][社区]显示 gas ，并且显示gas是谁支付的！！！ 这个信息简直太重要了！
+- [tokens][社区]如果没有在家进来的时候，不能显示为0，要显示 loading
+- [tokens][社区]灰色的icon让人以为不能点击，更换icon
+- [unlock][metamask][社区]断网时能不unlock吗？
+- [unlock][metamask][socket]socket没有自动重连？metamask登录，笔记本盖上过后，打开再解锁的时候会出现这个问题
+- [unlock][助记词][imtoken]
+- [unlock][keystore]时间过长
+- [placeOrder][fills]能展示成交的时间长度吗或者撮合时间长度吗？
+- [placeOrder][fills][社区]展示下单价和成交价
+- [placeOrder][trades] 展示分润 和 LRC Fee 和 成交时间
+- [placeOrder][orderbook] 展示 LRC Fee
+- [placeOrder][ui]三列+MyOrdesMyTrades
+
 
 #### 0503 需求和想法
 
