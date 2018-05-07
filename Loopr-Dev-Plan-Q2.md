@@ -37,12 +37,15 @@
 
 #### Loopr2
 
-- imtoken 助记词
-- tx 和  order tx
-- 交易页面大优化
-- ETH gas 优化
-- LRC Fee 优化
-- Faq强化 和 问题反馈
+
+- [fills] rewardLRC 数据位数bug
+- [unlock][助记词] UX
+- [tx][gas]显示tx的gas，如果交易的gas显示，是由矿工支付gas
+- [tx]order tx
+- [token]icon
+
+
+
 
 
 
