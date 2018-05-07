@@ -2,22 +2,22 @@
 
 ## 重要且紧急 6月 Circulr
 
-让书鸿参与到 React Css 开发中
-- [Structure] Components & Routes & CSS
-将数据存储逻辑和UI组件进一步分离
-- [Contianer] FormContianer
-- [Container] DataContainers
-- [Container] SocketContainer
-- [Container] ThemeContainer
-将业务计算逻辑和UI组件进一步分离
-- [Formatter] TxFormatter
-- [Formatter] OrderFormatter
-- [Formatter] TokenFormatter
-- [Formatter] TickerFormatter
-封装交互通用组件
-- [Chart] HighChart / ECharts
-- [Animation] Modal/Panel/Alert/Notification
-- [Data]List/Table
+- 让书鸿参与到 React Css 开发中
+  - [Structure] Components & Routes & CSS
+- 将数据存储逻辑和UI组件进一步分离
+  - [Contianer] FormContianer
+  - [Container] DataContainers
+  - [Container] SocketContainer
+  - [Container] ThemeContainer
+- 将业务计算逻辑和UI组件进一步分离
+  - [Formatter] TxFormatter
+  - [Formatter] OrderFormatter
+  - [Formatter] TokenFormatter
+  - [Formatter] TickerFormatter
+- 封装交互通用组件
+  - [Chart] HighChart / ECharts
+  - [Animation] Modal/Panel/Alert/Notification
+  - [Data]List/Table
 
 
 
@@ -35,6 +35,8 @@
 - [账户] 刷新页面需解锁和安全模式
 - [账户] 观察模式的解锁问题
 - [Token]GAS整体优化
+- ETH gas 优化
+- LRC Fee 优化
 - 其他
   - 🐞[Airdrop][relay]每次返回的空投结果都不一样(原因：负载均衡和request cookie)
   - 🐞[Token][token]的显示和过滤逻辑
