@@ -38,10 +38,10 @@
 #### Loopr2
 
 
-- [fills] rewardLRC 数据位数bug
-- [unlock][助记词] UX
-- [tx][gas]显示tx的gas，如果交易的gas显示，是由矿工支付gas
-- [tx]order tx
+- ✅[fills] rewardLRC 数据位数bug
+- ✅[unlock][助记词] UX
+- ✅[tx][gas]显示tx的gas，如果交易的gas显示，是由矿工支付gas
+- ✅[tx]order tx
 - [token]icon
 
 
