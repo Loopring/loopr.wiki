@@ -4,7 +4,7 @@
 - [tokens][社区]如果没有在家进来的时候，不能显示为0，要显示 loading
 - [tokens][社区]灰色的icon让人以为不能点击，更换icon
 - [unlock][metamask][社区]断网时能不unlock吗？
-- [unlock][socket]笔记本盖上过后，打开再解锁的时候会出现socket无法重连问题（应该是socket连接挂掉了，但是没有机会触发重连）
+- [socket]断网，睡眠等触发的无法连接的问题
 - [unlock][助记词][imtoken]
 - [unlock][keystore]时间过长
 - [placeOrder][fills]能展示成交的时间长度吗或者撮合时间长度吗？
