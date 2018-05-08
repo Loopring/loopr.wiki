@@ -17,11 +17,12 @@
 #### Circulr
 
 - 侯宗保
-  - 支持书鸿：完成Components & Routes & Layout 架构
-  - 支持永丰和亚东：完成 FormContainer: form和 store进行通信
+  - ✅支持书鸿：完成Components & Routes & Layout 架构
+  - ✅支持永丰和亚东：完成modules的业务框架，开始 form 和 formatter 业务功能的实现
   - 抽离Loopr2中可复用的container和Component
-  - 优化DataContainer
-  - 优化SocketContainer： Pusher ?
+  - 支持永丰和亚东：完成 FormContainer: form和 store进行通信
+  - 优化DataContainer 和 ListContainer
+  - 优化SocketContainer：Pusher？
 - 书鸿
   - 将 Html 添加到到 React Component 中
   - 表单组件优化完成
@@ -30,13 +31,11 @@
   - TxFormatter
   - OrderFormatter
   - TokenFormatter
-  - MathJS
   - Transfer form
   - Convert form
   - Placer Order form
 
 #### Loopr2
-
 
 - ✅[fills] rewardLRC 数据位数bug
 - ✅[unlock][助记词] UX
