@@ -1,18 +1,28 @@
-#### 0504~06 需求和想法
 
-- [txs][社区]显示 gas ，并且显示gas是谁支付的！！！ 这个信息简直太重要了！
+#### 0507~08 反馈和想法
+
+- transaction的分类：convert根据token过滤，加上买入和卖出，LRC Fee 和 LRC Rewward？
+- transaction颜色：
+- transaction FAQ:一次授权，多次交易
+- 分页：
+- 🐞cancel Order 没有弹出那个 确认的弹窗
+- cancel Order 加上文字：取消中，加上提示：等待以太坊确认交易
+
+#### 0504~06 反馈和想法
+- 🐞[Global]全局异常捕获程序出错后怎么跳转到异常页面
+- ✅[txs][社区]显示 gas ，并且显示gas是谁支付的！！！ 这个信息简直太重要了！
 - [tokens][社区]如果没有在家进来的时候，不能显示为0，要显示 loading
 - [tokens][社区]灰色的icon让人以为不能点击，更换icon
 - [unlock][metamask][社区]断网时能不unlock吗？
 - [socket]断网，睡眠等触发的无法连接的问题
-- [unlock][助记词][imtoken]
+- ✅[unlock][助记词][imtoken]
 - [unlock][keystore]时间过长
 - [placeOrder][fills]能展示成交的时间长度吗或者撮合时间长度吗？
 - [placeOrder][fills][社区]展示下单价和成交价
 - [placeOrder][trades] 展示分润 和 LRC Fee 和 成交时间
 - [placeOrder][orderbook] 展示 LRC Fee
 - [placeOrder][ui]三列+MyOrdesMyTrades
-- [Global]全局异常捕获程序出错后怎么跳转到异常页面
+
 
 
 #### 0503 需求和想法
