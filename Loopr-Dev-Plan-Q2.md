@@ -20,9 +20,13 @@
   - ✅支持书鸿：完成Components & Routes & Layout 架构
   - ✅支持永丰和亚东：完成modules的业务框架，开始 form 和 formatter 业务功能的实现
   - 抽离Loopr2中可复用的container和Component
-  - 支持永丰和亚东：完成 FormContainer: form和 store进行通信
-  - 优化DataContainer 和 ListContainer
-  - 优化SocketContainer：Pusher？
+     - List,Socket
+     - Modal,Locales
+     - Settings,Account,
+     - SelectContainer,Coin,Trend,Alert,Notification,ListPagination
+  - Socket优化：SocketContainer
+  - 支持永丰和亚东：FormContianer
+  - 数据业务开发：优化DataContainer 和 ListContainer
 - 书鸿
   - 将 Html 添加到到 React Component 中
   - 表单组件优化完成
