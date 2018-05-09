@@ -1,12 +1,15 @@
 
 #### 0507~08 反馈和想法
 
+transaction的分类：convert根据token过滤，加上买入和卖出，LRC Fee 和 LRC Rewward？
 - transaction的分类：convert根据token过滤，加上买入和卖出，LRC Fee 和 LRC Rewward？
 - transaction颜色：
 - transaction FAQ:一次授权，多次交易
-- 分页：
 - 🐞cancel Order 没有弹出那个 确认的弹窗
-- cancel Order 加上文字：取消中，加上提示：等待以太坊确认交易
+- ✅分页：
+- ✅cancel Order 加上文字：取消中，加上提示：等待以太坊确认交易
+- ✅notification error的自动消失
+
 
 #### 0504~06 反馈和想法
 - 🐞[Global]全局异常捕获程序出错后怎么跳转到异常页面
