@@ -1,6 +1,9 @@
 #### 0509~10 反馈和想法
 - Loopr2 改名为 Loopr
 - ESlint 和 文件自动格式化 保存就自动格式化（书鸿的code需要规范）
+- 🐞ie object.assign ---polyfill
+
+
 
 
 #### 0507~08 反馈和想法
