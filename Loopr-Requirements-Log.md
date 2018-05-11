@@ -1,3 +1,10 @@
+#### 0510  需求整理
+
+- [circulr] unlock form ui 优化，改为蓝色的背景，和 settings 的效果一致
+- [circulr] UX 优化: 
+   - transfer form ux 优化 1、中间加一列很怪异 2、和用户中心的 transafer 不统一，解决方案：panel
+   - transaction detail ux 优化 解决方案：右侧panel
+   - 其他ux优化：统一解决方案：层级更高的 panel来实现
 
 
 
