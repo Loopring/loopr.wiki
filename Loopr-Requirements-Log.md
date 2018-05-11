@@ -1,4 +1,7 @@
-#### 0510  需求确认
+
+
+
+#### 0510  relay 需求确认
 
 - [东哥] SoftCancel —— 待定
 - [东哥] txs：初始txs + 自动检测address 有什么token——待定
@@ -9,15 +12,11 @@
 - [Loopr] 一键购买
 
 
-
-
 #### 0509 反馈和想法
+- Metamask的中断问题，改到签名的时候给拥护提示
 - Loopr2 改名为 Loopr
 - ESlint 和 文件自动格式化 保存就自动格式化（书鸿的code需要规范）
 - 🐞ie object.assign ---polyfill
-
-
-
 
 #### 0507~08 反馈和想法
 
