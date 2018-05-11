@@ -1,4 +1,17 @@
-#### 0509~10 反馈和想法
+#### 0510  需求确认
+
+- [东哥] SoftCancel —— 待定
+- [东哥] txs：初始txs + 自动检测address 有什么token——待定
+- [Loopr] socket：orders/fills/transactions （Socket + RPC）
+- [Loopr] CMC Price Chart & Markets
+- [Loopr] Order Book New Socket.io
+- [Loopr] 扫码下单 
+- [Loopr] 一键购买
+
+
+
+
+#### 0509 反馈和想法
 - Loopr2 改名为 Loopr
 - ESlint 和 文件自动格式化 保存就自动格式化（书鸿的code需要规范）
 - 🐞ie object.assign ---polyfill
