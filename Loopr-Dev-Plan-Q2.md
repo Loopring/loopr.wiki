@@ -6,18 +6,26 @@
 
 - 侯宗保 
   - 协助永丰完成 formWrapper 和 formContainer
-  - 协助永丰完成 formWrapper 和 formContainer
+  - 协助书鸿完成页面助交互（panel & transation)————建议暂定全部modals和routes
   - 完成 tokenList，ordersList
   - 完成 locales orders部分
-  - 优化 modal container，优化 getModel,封装ListModel
+  - 优化 modal container，优化 getModel, 封装 ListModel
 - 其他
-  - Transactions
-  - Settings
-  - Account
   - Config
+  - Account
+  - Settings
+  - Transactions
 
+#### loopr
 
-
+- [token]icon
+- [token]number display (正常余额，usd,cny法币估值)
+- [markets][orders][orderbook][sockets]
+- [markets][tradeshistory]
+- [markets][placeOrder]
+- [gas][gasContianer][gasComponent]
+- [scoket][balance][loading]
+- 其他
 
 
 ## May Week2 0507~05113
@@ -48,7 +56,7 @@
 - ✅[unlock][助记词] UX
 - ✅[tx][gas]显示tx的gas，如果交易的gas显示，是由矿工支付gas
 - ✅[tx]order tx
-- [token]icon
+
 
 
 
