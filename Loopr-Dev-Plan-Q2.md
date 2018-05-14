@@ -17,15 +17,20 @@
   - Transactions
 
 #### loopr
+- bug
+  - [bug][convert]顺序出错
+  - [cancelOrder]
+  - [object.assign]
+- 优化
+  - [token]icon
+  - [token]number display (正常余额，usd,cny法币估值)
+  - [markets][orders][orderbook][sockets]
+  - [markets][tradeshistory]
+  - [markets][placeOrder]
+  - [gas][gasContianer][gasComponent]
+  - [scoket][balance][loading]
 
-- [token]icon
-- [token]number display (正常余额，usd,cny法币估值)
-- [markets][orders][orderbook][sockets]
-- [markets][tradeshistory]
-- [markets][placeOrder]
-- [gas][gasContianer][gasComponent]
-- [scoket][balance][loading]
-- 其他
+
 
 
 ## May Week2 0507~05113
