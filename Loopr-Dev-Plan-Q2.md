@@ -21,6 +21,7 @@
   - [bug][convert]顺序出错
   - [cancelOrder]
   - [object.assign]
+  - ticker_req store 没及时更新问题
 - 优化
   - [token]icon
   - [token]number display (正常余额，usd,cny法币估值)
