@@ -1,4 +1,29 @@
 
+## Circulr Todolist
+
+- Formatters
+  - tokens/token formatter
+  - order/orders formatter
+  - tx/txs formatter
+  - ticker/tickers formatter
+  - common formatter:  Price,Amount,Total等
+- Models
+  - Sockets Models
+  - RPC Models
+  - Token Models
+- Containers
+  - Gas Form Container
+- Modules
+  - Storage，Config，Locales
+- 其他
+  - HTTP 请求 无法连接或者连接超时？
+  - contianer 嵌套ID 和 alias
+  - scroll bar
+
+  
+
+  
+
 
 ## May Week3 0514~05120
 
