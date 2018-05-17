@@ -16,11 +16,10 @@
 - Containers
   - Gas Form Container
 - 其他
+  - animation (先都使用modals吧)
   - HTTP 请求 无法连接或者连接超时？
   - contianer 嵌套ID 和 alias
   - scroll bar
-
-  
 
   
 
