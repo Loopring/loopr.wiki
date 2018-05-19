@@ -3,25 +3,21 @@
 
 - Modules
   - Storage，Config，Locales
-- Formatters
-  - tokens/token formatter
-  - order/orders formatter
-  - tx/txs formatter
-  - ticker/tickers formatter
-  - common formatter:  Price,Amount,Total等
-- Models
-  - Sockets Models
-  - RPC Models
-  - Token Models
 - Containers
   - Gas Form Container
 - 其他
   - animation (先都使用modals吧)
   - HTTP 请求 无法连接或者连接超时？
-  - contianer 嵌套ID 和 alias
   - scroll bar
 
   
+
+
+## May Week4 0521~0527
+
+侯宗保
+- Review PlaceOrder Page & Formatter (FormContainer)
+- 完成 locales orders部分
 
 
 ## May Week3 0514~05120
@@ -29,16 +25,12 @@
 #### Circulr
 
 - 侯宗保 
-  - 协助永丰完成 formWrapper 和 formContainer
+  - ✅初步完成 tokenList，ordersList,fillList,ringDetail,txList,txDetail,tickersList
+  - ✅初步完成 tokensFm，tokenFm,orderFm,OrdersFm,txFm,fillFm,ringFm,tickersFm
   - 协助书鸿完成页面助交互（panel & transation)————建议暂定全部modals和routes
-  - 完成 tokenList，ordersList
-  - 完成 locales orders部分
-  - 优化 modal container，优化 getModel, 封装 ListModel
-- 其他
-  - Config
-  - Account
-  - Settings
-  - Transactions
+  - Data-Bind / ListModel /ItemModel for Detail Page
+  - 优化 modal container，优化 getModel, 封装 ListModel（contianer 嵌套ID 和 alias）
+
 
 #### loopr
 - bug
