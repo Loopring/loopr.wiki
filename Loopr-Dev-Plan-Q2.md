@@ -11,14 +11,12 @@
   - scroll bar
 
   
-
-
 ## May Week4 0521~0527
 
 侯宗保
+- 核心动画的完成（Panel+Animation）
 - Review PlaceOrder Page & Formatter (FormContainer)
-- 完成 locales orders部分
-
+- locales的架构
 
 ## May Week3 0514~05120
 
@@ -27,9 +25,7 @@
 - 侯宗保 
   - ✅初步完成 tokenList，ordersList,fillList,ringDetail,txList,txDetail,tickersList
   - ✅初步完成 tokensFm，tokenFm,orderFm,OrdersFm,txFm,fillFm,ringFm,tickersFm
-  - 协助书鸿完成页面助交互（panel & transation)————建议暂定全部modals和routes
-  - Data-Bind / ListModel /ItemModel for Detail Page
-  - 优化 modal container，优化 getModel, 封装 ListModel（contianer 嵌套ID 和 alias）
+  - ✅初步完成 上述页面的串联和关联
 
 
 #### loopr
