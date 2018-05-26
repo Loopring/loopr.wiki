@@ -9,11 +9,12 @@
 - ❓图表：获取 Token 在全网的Ticker，参考CMP(mytoken)——首页需要
 - ❓获取 Token 在各个交易所的行情信息，参考CMP(mytoken谈合作)
 - ❓获取 Token 在各个交易所的Depth信息，参考 CMP
-- P2P交易的relay支持（待讨论）
-- 一键购买的relay支持（待讨论）
-- 扫码签名的relay支持（待讨论）
+- ❎P2P交易的relay支持（待讨论）
 
 
 其他
 - 订单状态：取消中
+- 直接吃单功能——待讨论
+- 一键购买的relay支持（待讨论）
+- 扫码签名的relay支持（待讨论）
  
